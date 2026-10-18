@@ -1,2413 +1,2513 @@
 {
- "trip": "Patagonia & Polinesia 2026",
- "updated": "2026-10-04",
- "photos": [
-  {
-   "file": "001.jpg",
-   "day": 1,
-   "caption": "Pronti a partire, Linate alle prime luci"
-  },
-  {
-   "file": "002.jpg",
-   "day": 1,
-   "caption": "Alba dal finestrino, poco dopo il decollo"
-  },
-  {
-   "file": "003.jpg",
-   "day": 1,
-   "caption": "Le Ande innevate viste dall'aereo"
-  },
-  {
-   "file": "004.jpg",
-   "day": 1,
-   "caption": "Tredici ore e mezza dopo, si atterra a Buenos Aires"
-  },
-  {
-   "file": "005.jpg",
-   "day": 2,
-   "caption": "Il Cabildo e i palazzi di Plaza de Mayo"
-  },
-  {
-   "file": "006.jpg",
-   "day": 2,
-   "caption": "La bandiera argentina davanti alla Casa Rosada"
-  },
-  {
-   "file": "007.jpg",
-   "day": 2,
-   "caption": "Il cambio della guardia"
-  },
-  {
-   "file": "008.jpg",
-   "day": 2,
-   "caption": "La tomba di San Martín nella Catedral Metropolitana"
-  },
-  {
-   "file": "009.jpg",
-   "day": 2,
-   "caption": "La cupola della Catedral Metropolitana"
-  },
-  {
-   "file": "010.jpg",
-   "day": 2,
-   "caption": "La Casa Rosada e il monumento a Belgrano"
-  },
-  {
-   "file": "011.jpg",
-   "day": 2,
-   "caption": "Il cielo di Buenos Aires"
-  },
-  {
-   "file": "012.jpg",
-   "day": 2,
-   "caption": "Il murale di Messi sulla strada per La Boca"
-  },
-  {
-   "file": "013.jpg",
-   "day": 2,
-   "caption": "Street art lungo il tragitto"
-  },
-  {
-   "file": "014.jpg",
-   "day": 2,
-   "caption": "La Bombonera, lo stadio del Boca Juniors"
-  },
-  {
-   "file": "015.jpg",
-   "day": 2,
-   "caption": "I colori del Boca sui muri del quartiere"
-  },
-  {
-   "file": "016.jpg",
-   "day": 2,
-   "caption": "L'ingresso del Club Atlético Boca Juniors"
-  },
-  {
-   "file": "017.jpg",
-   "day": 2,
-   "caption": "Murales nel cuore de La Boca"
-  },
-  {
-   "file": "018.jpg",
-   "day": 2,
-   "caption": "\"La Boca resiste y propone\""
-  },
-  {
-   "file": "019.jpg",
-   "day": 2,
-   "caption": "Le bancarelle lungo il Caminito"
-  },
-  {
-   "file": "020.jpg",
-   "day": 2,
-   "caption": "Noi due tra le case di lamiera colorata"
-  },
-  {
-   "file": "021.jpg",
-   "day": 2,
-   "caption": "Un artista di strada al lavoro sul Caminito"
-  },
-  {
-   "file": "022.jpg",
-   "day": 2,
-   "caption": "Le case colorate del Caminito"
-  },
-  {
-   "file": "023.jpg",
-   "day": 2,
-   "caption": "Tavolini e negozi lungo la stradina-museo"
-  },
-  {
-   "file": "024.jpg",
-   "day": 2,
-   "caption": "L'angolo rosso all'imbocco del Caminito"
-  },
-  {
-   "file": "025.jpg",
-   "day": 2,
-   "caption": "República de La Boca"
-  },
-  {
-   "file": "026.jpg",
-   "day": 2,
-   "caption": "Il Rincón del Caminito"
-  },
-  {
-   "file": "027.jpg",
-   "day": 2,
-   "caption": "Il murale della República de La Boca"
-  },
-  {
-   "file": "028.jpg",
-   "day": 2,
-   "caption": "Giallo e blu, i colori del quartiere"
-  },
-  {
-   "file": "029.jpg",
-   "day": 2,
-   "caption": "Maradona che saluta dal balcone"
-  },
-  {
-   "file": "030.jpg",
-   "day": 2,
-   "caption": "Seduti sui gradini del Caminito"
-  },
-  {
-   "file": "031.jpg",
-   "day": 2,
-   "caption": "L'ultimo sguardo al Caminito"
-  },
-  {
-   "file": "032.jpg",
-   "day": 2,
-   "caption": "La Floralis Genérica, a Recoleta"
-  },
-  {
-   "file": "033.jpg",
-   "day": 2,
-   "caption": "Il sole di maggio su una saracinesca di San Telmo"
-  },
-  {
-   "file": "034.jpg",
-   "day": 2,
-   "caption": "Murales lungo Avenida de Mayo"
-  },
-  {
-   "file": "035.jpg",
-   "day": 2,
-   "caption": "Manifesti e street art a San Telmo"
-  },
-  {
-   "file": "036.jpg",
-   "day": 2,
-   "caption": "Le strade acciottolate di San Telmo"
-  },
-  {
-   "file": "037.jpg",
-   "day": 2,
-   "caption": "L'ingresso del Mercado de San Telmo, 1897"
-  },
-  {
-   "file": "038.jpg",
-   "day": 2,
-   "caption": "Dentro il mercato, tra ferro e vetro"
-  },
-  {
-   "file": "039.jpg",
-   "day": 2,
-   "caption": "La struttura Belle Époque del mercato"
-  },
-  {
-   "file": "040.jpg",
-   "day": 2,
-   "caption": "Gli stand gastronomici del mercato"
-  },
-  {
-   "file": "041.jpg",
-   "day": 2,
-   "caption": "Gli ombrelli colorati di San Telmo"
-  },
-  {
-   "file": "042.jpg",
-   "day": 2,
-   "caption": "Cielo di ombrelli"
-  },
-  {
-   "file": "043.jpg",
-   "day": 2,
-   "caption": "Il nostro primo brindisi, a 360 gradi"
-  },
-  {
-   "file": "044.jpg",
-   "day": 2,
-   "caption": "Il Puente de la Mujer di notte, Puerto Madero"
-  },
-  {
-   "file": "045.jpg",
-   "day": 2,
-   "caption": "Le gru del vecchio porto, dopo cena"
-  },
-  {
-   "file": "046.jpg",
-   "day": 2,
-   "caption": "Il pilone del Puente de la Mujer"
-  },
-  {
-   "file": "047.jpg",
-   "day": 3,
-   "caption": "Buon giorno, Plaza de Mayo"
-  },
-  {
-   "file": "048.jpg",
-   "day": 3,
-   "caption": "Il prato davanti alla Casa Rosada"
-  },
-  {
-   "file": "049.jpg",
-   "day": 3,
-   "caption": "La Fragata Sarmiento, a Puerto Madero"
-  },
-  {
-   "file": "050.jpg",
-   "day": 3,
-   "caption": "Le gru dei vecchi docks"
-  },
-  {
-   "file": "051.jpg",
-   "day": 3,
-   "caption": "Seduto su una gru di Puerto Madero"
-  },
-  {
-   "file": "052.jpg",
-   "day": 3,
-   "caption": "Lucrezia e la gru"
-  },
-  {
-   "file": "053.jpg",
-   "day": 3,
-   "caption": "Il lungofiume di Puerto Madero"
-  },
-  {
-   "file": "054.jpg",
-   "day": 3,
-   "caption": "La scultura a Puerto Madero"
-  },
-  {
-   "file": "055.jpg",
-   "day": 3,
-   "caption": "Noi due sul Río de la Plata"
-  },
-  {
-   "file": "056.jpg",
-   "day": 3,
-   "caption": "Il Giardino Giapponese, a Palermo"
-  },
-  {
-   "file": "057.jpg",
-   "day": 3,
-   "caption": "La gru di carta del Giardino Giapponese"
-  },
-  {
-   "file": "058.jpg",
-   "day": 3,
-   "caption": "I torii rossi sul laghetto"
-  },
-  {
-   "file": "059.jpg",
-   "day": 3,
-   "caption": "Il sentiero dei torii"
-  },
-  {
-   "file": "060.jpg",
-   "day": 3,
-   "caption": "Le balconate del teatro diventato libreria"
-  },
-  {
-   "file": "061.jpg",
-   "day": 3,
-   "caption": "El Ateneo Grand Splendid, dal palco"
-  },
-  {
-   "file": "062.jpg",
-   "day": 3,
-   "caption": "La platea piena di libri"
-  },
-  {
-   "file": "063.jpg",
-   "day": 3,
-   "caption": "El Ateneo visto dall'alto"
-  },
-  {
-   "file": "064.jpg",
-   "day": 3,
-   "caption": "La scala d'onore del Teatro Colón"
-  },
-  {
-   "file": "065.jpg",
-   "day": 3,
-   "caption": "Il lucernario del Teatro Colón"
-  },
-  {
-   "file": "066.jpg",
-   "day": 3,
-   "caption": "Una scultura nel foyer del Colón"
-  },
-  {
-   "file": "067.jpg",
-   "day": 3,
-   "caption": "Dettaglio di marmo"
-  },
-  {
-   "file": "068.jpg",
-   "day": 3,
-   "caption": "Il Salón Dorado"
-  },
-  {
-   "file": "069.jpg",
-   "day": 3,
-   "caption": "La cupola del Salón Dorado"
-  },
-  {
-   "file": "070.jpg",
-   "day": 3,
-   "caption": "Lo scalone del Teatro Colón"
-  },
-  {
-   "file": "071.jpg",
-   "day": 3,
-   "caption": "La sala del Teatro Colón, dal palco"
-  },
-  {
-   "file": "072.jpg",
-   "day": 3,
-   "caption": "Il foyer con il tappeto rosso"
-  },
-  {
-   "file": "073.jpg",
-   "day": 3,
-   "caption": "Un bus per Palermo"
-  },
-  {
-   "file": "074.jpg",
-   "day": 3,
-   "caption": "L'Obelisco e le lettere BA"
-  },
-  {
-   "file": "075.jpg",
-   "day": 3,
-   "caption": "Un palazzo di Avenida de Mayo"
-  },
-  {
-   "file": "076.jpg",
-   "day": 3,
-   "caption": "Antico e moderno, nel centro"
-  },
-  {
-   "file": "077.jpg",
-   "day": 3,
-   "caption": "L'ingresso dell'Aljibe"
-  },
-  {
-   "file": "078.jpg",
-   "day": 3,
-   "caption": "Il palco del tango"
-  },
-  {
-   "file": "079.jpg",
-   "day": 3,
-   "caption": "Lucrezia all'Aljibe"
-  },
-  {
-   "file": "080.jpg",
-   "day": 3,
-   "caption": "La sala prima dello spettacolo"
-  },
-  {
-   "file": "081.jpg",
-   "day": 3,
-   "caption": "Tango"
-  },
-  {
-   "file": "082.jpg",
-   "day": 3,
-   "caption": "La danza folklorica"
-  },
-  {
-   "file": "083.jpg",
-   "day": 3,
-   "caption": "La compagnia sul palco"
-  },
-  {
-   "file": "084.jpg",
-   "day": 3,
-   "caption": "I saluti finali"
-  },
-  {
-   "file": "085.jpg",
-   "day": 4,
-   "caption": "Le case di legno di El Calafate"
-  },
-  {
-   "file": "086.jpg",
-   "day": 4,
-   "caption": "Il nostro lodge, in paese"
-  },
-  {
-   "file": "087.jpg",
-   "day": 4,
-   "caption": "La via principale del paese"
-  },
-  {
-   "file": "088.jpg",
-   "day": 4,
-   "caption": "Il centro di El Calafate"
-  },
-  {
-   "file": "089.jpg",
-   "day": 4,
-   "caption": "L'ingresso della Reserva Laguna Nimez"
-  },
-  {
-   "file": "090.jpg",
-   "day": 4,
-   "caption": "Il sentiero tra la steppa"
-  },
-  {
-   "file": "091.jpg",
-   "day": 4,
-   "caption": "Le lagune della riserva"
-  },
-  {
-   "file": "092.jpg",
-   "day": 4,
-   "caption": "Verso il Mirador Lago Argentino"
-  },
-  {
-   "file": "093.jpg",
-   "day": 4,
-   "caption": "Il rifugio per il birdwatching"
-  },
-  {
-   "file": "094.jpg",
-   "day": 4,
-   "caption": "Dalla feritoia del rifugio"
-  },
-  {
-   "file": "095.jpg",
-   "day": 4,
-   "caption": "La laguna dalla finestra del rifugio"
-  },
-  {
-   "file": "096.jpg",
-   "day": 4,
-   "caption": "La riva del Lago Argentino"
-  },
-  {
-   "file": "097.jpg",
-   "day": 4,
-   "caption": "Un'oca andina nella steppa"
-  },
-  {
-   "file": "098.jpg",
-   "day": 4,
-   "caption": "Il cielo della Patagonia"
-  },
-  {
-   "file": "099.jpg",
-   "day": 4,
-   "caption": "Le montagne innevate oltre la laguna"
-  },
-  {
-   "file": "100.jpg",
-   "day": 4,
-   "caption": "Il lago e le Ande sullo sfondo"
-  },
-  {
-   "file": "101.jpg",
-   "day": 4,
-   "caption": "Le cime innevate sul Lago Argentino"
-  },
-  {
-   "file": "102.jpg",
-   "day": 4,
-   "caption": "Noi due sulla passerella, a 360 gradi"
-  },
-  {
-   "file": "103.jpg",
-   "day": 4,
-   "caption": "La laguna specchio, con i pioppi"
-  },
-  {
-   "file": "104.jpg",
-   "day": 4,
-   "caption": "Uccelli acquatici nella riserva"
-  },
-  {
-   "file": "105.jpg",
-   "day": 4,
-   "caption": "Lucrezia sulla panchina, davanti alla laguna"
-  },
-  {
-   "file": "106.jpg",
-   "day": 4,
-   "caption": "La strada che scende verso il lago"
-  },
-  {
-   "file": "107.jpg",
-   "day": 4,
-   "caption": "Un ibis sul tetto, tra le lucine"
-  },
-  {
-   "file": "108.jpg",
-   "day": 4,
-   "caption": "L'ibis dalla faccia nera da vicino"
-  },
-  {
-   "file": "109.jpg",
-   "day": 4,
-   "caption": "La scalinata colorata del paese"
-  },
-  {
-   "file": "110.jpg",
-   "day": 4,
-   "caption": "La casa azzurra, verso sera"
-  },
-  {
-   "file": "111.jpg",
-   "day": 5,
-   "caption": "La strada verso il parco, tra le montagne"
-  },
-  {
-   "file": "112.jpg",
-   "day": 5,
-   "caption": "I primi iceberg solitari sul Lago Argentino"
-  },
-  {
-   "file": "113.jpg",
-   "day": 5,
-   "caption": "L'ingresso del Parco Nazionale Los Glaciares"
-  },
-  {
-   "file": "114.jpg",
-   "day": 5,
-   "caption": "Il fronte del Perito Moreno, con un battello sotto la parete"
-  },
-  {
-   "file": "115.jpg",
-   "day": 5,
-   "caption": "La parete di ghiaccio e le cime dietro"
-  },
-  {
-   "file": "116.jpg",
-   "day": 5,
-   "caption": "I pinnacoli del ghiacciaio da vicino"
-  },
-  {
-   "file": "117.jpg",
-   "day": 5,
-   "caption": "Il fronte visto dalle passerelle"
-  },
-  {
-   "file": "118.jpg",
-   "day": 5,
-   "caption": "Il ghiacciaio e il bosco sulla riva opposta"
-  },
-  {
-   "file": "119.jpg",
-   "day": 5,
-   "caption": "La baia con gli iceberg alla deriva"
-  },
-  {
-   "file": "120.jpg",
-   "day": 5,
-   "caption": "Noi due sulle passerelle, con l'alone del sole"
-  },
-  {
-   "file": "121.jpg",
-   "day": 5,
-   "caption": "La parete lunga cinque chilometri"
-  },
-  {
-   "file": "122.jpg",
-   "day": 5,
-   "caption": "Sul punto panoramico, davanti al ghiacciaio"
-  },
-  {
-   "file": "123.jpg",
-   "day": 5,
-   "caption": "Il Perito Moreno e le montagne innevate"
-  },
-  {
-   "file": "124.jpg",
-   "day": 5,
-   "caption": "Il battello sotto la parete, per capire le proporzioni"
-  },
-  {
-   "file": "125.jpg",
-   "day": 5,
-   "caption": "Il fronte dal lago"
-  },
-  {
-   "file": "126.jpg",
-   "day": 5,
-   "caption": "Un iceberg azzurro alla deriva"
-  },
-  {
-   "file": "127.jpg",
-   "day": 5,
-   "caption": "Ghiaccio e nuvole sul lago"
-  },
-  {
-   "file": "128.jpg",
-   "day": 5,
-   "caption": "Le cime che dominano il ghiacciaio"
-  },
-  {
-   "file": "129.jpg",
-   "day": 5,
-   "caption": "L'iceberg e il cielo carico"
-  },
-  {
-   "file": "130.jpg",
-   "day": 5,
-   "caption": "Noi due a prua, verso il ghiacciaio"
-  },
-  {
-   "file": "131.jpg",
-   "day": 5,
-   "caption": "Il ghiacciaio che si perde all'orizzonte"
-  },
-  {
-   "file": "132.jpg",
-   "day": 5,
-   "caption": "Sotto la parete, a poche decine di metri"
-  },
-  {
-   "file": "133.jpg",
-   "day": 5,
-   "caption": "Il profilo del fronte dal catamarano"
-  },
-  {
-   "file": "134.jpg",
-   "day": 5,
-   "caption": "L'ultimo iceberg prima del rientro"
-  },
-  {
-   "file": "135.jpg",
-   "day": 5,
-   "caption": "Il ghiaccio azzurro da vicino"
-  },
-  {
-   "file": "136.jpg",
-   "day": 5,
-   "caption": "L'agnello arrosto consigliato da Ariel"
-  },
-  {
-   "file": "137.jpg",
-   "day": 6,
-   "caption": "Punta Bandera, il porto di partenza sul Lago Argentino"
-  },
-  {
-   "file": "138.jpg",
-   "day": 6,
-   "caption": "Il catamarano che ci porta su per il Brazo Norte"
-  },
-  {
-   "file": "139.jpg",
-   "day": 6,
-   "caption": "Il primo iceberg, sotto le pareti di roccia"
-  },
-  {
-   "file": "140.jpg",
-   "day": 6,
-   "caption": "La doppia scia dello scafo, verso nord"
-  },
-  {
-   "file": "141.jpg",
-   "day": 6,
-   "caption": "Prua verso le montagne innevate"
-  },
-  {
-   "file": "142.jpg",
-   "day": 6,
-   "caption": "In fondo al braccio compare il fronte dell'Upsala"
-  },
-  {
-   "file": "143.jpg",
-   "day": 6,
-   "caption": "Ghiaccio alla deriva davanti al ghiacciaio"
-  },
-  {
-   "file": "144.jpg",
-   "day": 6,
-   "caption": "L'Upsala incastrato tra le montagne"
-  },
-  {
-   "file": "145.jpg",
-   "day": 6,
-   "caption": "La lingua di ghiaccio che scende fino al lago"
-  },
-  {
-   "file": "146.jpg",
-   "day": 6,
-   "caption": "Un iceberg azzurro davanti alla parete"
-  },
-  {
-   "file": "147.jpg",
-   "day": 6,
-   "caption": "Il fronte dell'Upsala nella foschia del mattino"
-  },
-  {
-   "file": "148.jpg",
-   "day": 6,
-   "caption": "Ghiaccio in primo piano, cime sullo sfondo"
-  },
-  {
-   "file": "149.jpg",
-   "day": 6,
-   "caption": "Quanto è largo il fronte dell'Upsala"
-  },
-  {
-   "file": "150.jpg",
-   "day": 6,
-   "caption": "In prua, con l'aria gelida addosso"
-  },
-  {
-   "file": "151.jpg",
-   "day": 6,
-   "caption": "Un ghiacciaio sospeso tra le rocce scure"
-  },
-  {
-   "file": "152.jpg",
-   "day": 6,
-   "caption": "Ghiaccio che scende dalla montagna fin quasi al bosco"
-  },
-  {
-   "file": "153.jpg",
-   "day": 6,
-   "caption": "La parete azzurra vista dall'acqua"
-  },
-  {
-   "file": "154.jpg",
-   "day": 6,
-   "caption": "La baia dello Spegazzini si apre davanti a noi"
-  },
-  {
-   "file": "155.jpg",
-   "day": 6,
-   "caption": "L'approdo dello Spegazzini"
-  },
-  {
-   "file": "156.jpg",
-   "day": 6,
-   "caption": "Pranzo al rifugio, con il ghiacciaio dalla vetrata"
-  },
-  {
-   "file": "157.jpg",
-   "day": 6,
-   "caption": "Le coordinate del rifugio, 50°13'36.3\"S 73°17'33.1\"W"
-  },
-  {
-   "file": "158.jpg",
-   "day": 6,
-   "caption": "Il catamarano ormeggiato, visto dalla passerella panoramica"
-  },
-  {
-   "file": "159.jpg",
-   "day": 6,
-   "caption": "Il pontile del rifugio, sotto la collinetta"
-  },
-  {
-   "file": "160.jpg",
-   "day": 6,
-   "caption": "La riva di sassi e il rifugio sopra il lago"
-  },
-  {
-   "file": "161.jpg",
-   "day": 6,
-   "caption": "Il fronte dello Spegazzini appoggiato alla roccia"
-  },
-  {
-   "file": "162.jpg",
-   "day": 6,
-   "caption": "I seracchi che si accavallano scendendo"
-  },
-  {
-   "file": "163.jpg",
-   "day": 6,
-   "caption": "La parete altissima, da pochi metri"
-  },
-  {
-   "file": "164.jpg",
-   "day": 6,
-   "caption": "Guglie di ghiaccio contro il cielo"
-  },
-  {
-   "file": "165.jpg",
-   "day": 6,
-   "caption": "I crepacci azzurri, da vicino"
-  },
-  {
-   "file": "166.jpg",
-   "day": 6,
-   "caption": "Il ghiaccio che sembra un'onda ferma"
-  },
-  {
-   "file": "167.jpg",
-   "day": 6,
-   "caption": "L'onda di ghiaccio dello Spegazzini"
-  },
-  {
-   "file": "168.jpg",
-   "day": 6,
-   "caption": "L'ultimo iceberg prima di rimettere la prua verso casa"
-  },
-  {
-   "file": "169.jpg",
-   "day": 6,
-   "caption": "Noi due davanti allo Spegazzini, congelati e contenti"
-  },
-  {
-   "file": "170.jpg",
-   "day": 6,
-   "caption": "Si rientra a Punta Bandera"
-  },
-  {
-   "file": "giroghiacciai.jpg",
-   "day": 6,
-   "caption": "Il nostro itinerario sul Lago Argentino: da El Calafate a Punta Bandera, poi in barca fino all'Upsala e allo Spegazzini",
-   "solo_galleria": true
-  },
-  {
-   "file": "171.jpg",
-   "day": 7,
-   "caption": "Il fuoco dell'asador, acceso appena arrivati"
-  },
-  {
-   "file": "172.jpg",
-   "day": 7,
-   "caption": "Un vecchio carro all'ingresso dell'estancia"
-  },
-  {
-   "file": "173.jpg",
-   "day": 7,
-   "caption": "La strada che entra nella valle"
-  },
-  {
-   "file": "174.jpg",
-   "day": 7,
-   "caption": "La chata, il carro con cui si portava la lana"
-  },
-  {
-   "file": "175.jpg",
-   "day": 7,
-   "caption": "Il nome dell'estancia, scritto sul fianco del carro"
-  },
-  {
-   "file": "176.jpg",
-   "day": 7,
-   "caption": "Le cime innevate oltre il recinto"
-  },
-  {
-   "file": "177.jpg",
-   "day": 7,
-   "caption": "Una ruota di carro appoggiata al corral"
-  },
-  {
-   "file": "178.jpg",
-   "day": 7,
-   "caption": "Il sentiero che porta al casco"
-  },
-  {
-   "file": "179.jpg",
-   "day": 7,
-   "caption": "Le pecore nel corral, con le Ande dietro"
-  },
-  {
-   "file": "180.jpg",
-   "day": 7,
-   "caption": "Gli alberi piantati a riparo dal vento"
-  },
-  {
-   "file": "181.jpg",
-   "day": 7,
-   "caption": "Una delle case dell'estancia, sotto i rami"
-  },
-  {
-   "file": "182.jpg",
-   "day": 7,
-   "caption": "I cavalli pronti per l'escursione"
-  },
-  {
-   "file": "183.jpg",
-   "day": 7,
-   "caption": "Il corral di legno e la montagna"
-  },
-  {
-   "file": "184.jpg",
-   "day": 7,
-   "caption": "Il gaucho che porta il gregge, in una nuvola di polvere"
-  },
-  {
-   "file": "185.jpg",
-   "day": 7,
-   "caption": "Il gaucho a cavallo davanti al galpón"
-  },
-  {
-   "file": "186.jpg",
-   "day": 7,
-   "caption": "In sella, tra le orecchie del cavallo"
-  },
-  {
-   "file": "187.jpg",
-   "day": 7,
-   "caption": "Si parte a cavallo, in fila indiana"
-  },
-  {
-   "file": "188.jpg",
-   "day": 7,
-   "caption": "Verso il lago, con la fila davanti"
-  },
-  {
-   "file": "189.jpg",
-   "day": 7,
-   "caption": "Il cielo enorme sopra la steppa"
-  },
-  {
-   "file": "190.jpg",
-   "day": 7,
-   "caption": "La pista che costeggia l'acqua"
-  },
-  {
-   "file": "191.jpg",
-   "day": 7,
-   "caption": "Lucrezia saluta, davanti al lago"
-  },
-  {
-   "file": "192.jpg",
-   "day": 7,
-   "caption": "La valle che si apre verso il braccio del lago"
-  },
-  {
-   "file": "193.jpg",
-   "day": 7,
-   "caption": "Le montagne riflesse nell'acqua ferma"
-  },
-  {
-   "file": "194.jpg",
-   "day": 7,
-   "caption": "Uno specchio perfetto, senza un filo di vento"
-  },
-  {
-   "file": "195.jpg",
-   "day": 7,
-   "caption": "La laguna e le Ande, dal punto più alto"
-  },
-  {
-   "file": "196.jpg",
-   "day": 7,
-   "caption": "Nuvole doppie, sopra e sotto"
-  },
-  {
-   "file": "197.jpg",
-   "day": 7,
-   "caption": "Il picco e il suo riflesso"
-  },
-  {
-   "file": "198.jpg",
-   "day": 7,
-   "caption": "Le pecore al pascolo dietro il galpón"
-  },
-  {
-   "file": "199.jpg",
-   "day": 7,
-   "caption": "La dimostrazione di tosatura, nel galpón del 1917"
-  },
-  {
-   "file": "200.jpg",
-   "day": 7,
-   "caption": "La pista del ritorno, lungo il lago"
-  },
-  {
-   "file": "201.jpg",
-   "day": 7,
-   "caption": "L'estancia vista dal prato, con le Ande dietro"
-  },
-  {
-   "file": "202.jpg",
-   "day": 7,
-   "caption": "Il cartello dell'Estancia Nibepo Aike"
-  },
-  {
-   "file": "203.jpg",
-   "day": 7,
-   "caption": "L'ultima cima prima di rientrare a El Calafate"
-  },
-  {
-   "file": "204.jpg",
-   "day": 8,
-   "caption": "Dal finestrino, le montagne e il Canale Beagle prima dell'atterraggio"
-  },
-  {
-   "file": "205.jpg",
-   "day": 8,
-   "caption": "Appena atterrati a Ushuaia, freddo e sole"
-  },
-  {
-   "file": "206.jpg",
-   "day": 8,
-   "caption": "Le navi rompighiaccio ormeggiate al porto"
-  },
-  {
-   "file": "207.jpg",
-   "day": 8,
-   "caption": "Il porto di Ushuaia, con le Ande sullo sfondo"
-  },
-  {
-   "file": "208.jpg",
-   "day": 8,
-   "caption": "Le casette colorate lungo il porto"
-  },
-  {
-   "file": "209.jpg",
-   "day": 8,
-   "caption": "Un murale sulle scale che salgono dal porto"
-  },
-  {
-   "file": "210.jpg",
-   "day": 8,
-   "caption": "La Prefectura sul lungomare"
-  },
-  {
-   "file": "211.jpg",
-   "day": 8,
-   "caption": "L'Area Naval Austral dell'Armada Argentina"
-  },
-  {
-   "file": "212.jpg",
-   "day": 8,
-   "caption": "Il cartello della Base Naval, ricoperto di adesivi"
-  },
-  {
-   "file": "213.jpg",
-   "day": 8,
-   "caption": "Una vecchia barca nel cortile del Presidio"
-  },
-  {
-   "file": "214.jpg",
-   "day": 8,
-   "caption": "Uno dei padiglioni della prigione"
-  },
-  {
-   "file": "215.jpg",
-   "day": 8,
-   "caption": "La pianta del Presidio, cinque bracci attorno a un corpo centrale"
-  },
-  {
-   "file": "216.jpg",
-   "day": 8,
-   "caption": "Una stufa in mezzo al corridoio, l'unico riscaldamento"
-  },
-  {
-   "file": "217.jpg",
-   "day": 8,
-   "caption": "Una cella dipinta, con il detenuto a righe"
-  },
-  {
-   "file": "218.jpg",
-   "day": 8,
-   "caption": "Un'altra cella, con un volto sulla parete"
-  },
-  {
-   "file": "219.jpg",
-   "day": 8,
-   "caption": "Il braccio su due piani, visto dalla balconata"
-  },
-  {
-   "file": "220.jpg",
-   "day": 8,
-   "caption": "Il corpo centrale, dove si incontrano i bracci"
-  },
-  {
-   "file": "221.jpg",
-   "day": 8,
-   "caption": "L'ingresso del padiglione 1, con il detenuto di guardia"
-  },
-  {
-   "file": "222.jpg",
-   "day": 8,
-   "caption": "I pinguini dipinti del museo"
-  },
-  {
-   "file": "223.jpg",
-   "day": 8,
-   "caption": "Il braccio lasciato com'era, con le porte delle celle"
-  },
-  {
-   "file": "224.jpg",
-   "day": 8,
-   "caption": "Lucrezia dietro le sbarre del Presidio"
-  },
-  {
-   "file": "225.jpg",
-   "day": 8,
-   "caption": "Il lavatoio della prigione"
-  },
-  {
-   "file": "226.jpg",
-   "day": 8,
-   "caption": "Le navi della marina nel porto, all'ora del tramonto"
-  },
-  {
-   "file": "227.jpg",
-   "day": 8,
-   "caption": "Un aereo che scende sul Canale Beagle"
-  },
-  {
-   "file": "228.jpg",
-   "day": 8,
-   "caption": "La Base Naval Ushuaia sotto il Monte Olivia"
-  },
-  {
-   "file": "229.jpg",
-   "day": 8,
-   "caption": "La baia al tramonto, con l'acqua ferma"
-  },
-  {
-   "file": "230.jpg",
-   "day": 8,
-   "caption": "Le case sul porto, riflesse nella baia"
-  },
-  {
-   "file": "231.jpg",
-   "day": 8,
-   "caption": "Il monumento all'Antartide Argentina"
-  },
-  {
-   "file": "232.jpg",
-   "day": 8,
-   "caption": "I gabbiani sul prato del lungomare"
-  },
-  {
-   "file": "233.jpg",
-   "day": 8,
-   "caption": "Il porto e le montagne innevate con la luce della sera"
-  },
-  {
-   "file": "234.jpg",
-   "day": 8,
-   "caption": "Casa Sartini, uno degli edifici storici del centro"
-  },
-  {
-   "file": "235.jpg",
-   "day": 8,
-   "caption": "Il pontile del porto, all'ultima luce"
-  },
-  {
-   "file": "236.jpg",
-   "day": 8,
-   "caption": "La strada del centro, con il bus del Presidio"
-  },
-  {
-   "file": "237.jpg",
-   "day": 9,
-   "caption": "L'alba della fine del mondo, dalla finestra della camera"
-  },
-  {
-   "file": "238.jpg",
-   "day": 9,
-   "caption": "Colazione davanti al cielo rosa"
-  },
-  {
-   "file": "239.jpg",
-   "day": 9,
-   "caption": "La Estación Fin del Mundo"
-  },
-  {
-   "file": "240.jpg",
-   "day": 9,
-   "caption": "Una vecchia macchina a vapore davanti alla stazione"
-  },
-  {
-   "file": "241.jpg",
-   "day": 9,
-   "caption": "La locomotiva verde, già in pressione"
-  },
-  {
-   "file": "242.jpg",
-   "day": 9,
-   "caption": "Il muso del trenino sui binari"
-  },
-  {
-   "file": "243.jpg",
-   "day": 9,
-   "caption": "Il treno che parte, con la montagna innevata dietro"
-  },
-  {
-   "file": "244.jpg",
-   "day": 9,
-   "caption": "La locomotiva di testa, con la bandiera argentina"
-  },
-  {
-   "file": "245.jpg",
-   "day": 9,
-   "caption": "La valle del fiume Pipo, tra torbiere e faggi"
-  },
-  {
-   "file": "246.jpg",
-   "day": 9,
-   "caption": "Un carrello per le pietre, dai tempi del treno dei prigionieri"
-  },
-  {
-   "file": "247.jpg",
-   "day": 9,
-   "caption": "Alla stazione del Parco Nazionale Tierra del Fuego"
-  },
-  {
-   "file": "248.jpg",
-   "day": 9,
-   "caption": "Il cartello della Ruta 3, al capolinea"
-  },
-  {
-   "file": "249.jpg",
-   "day": 9,
-   "caption": "Tierra del Fuego, Ruta Nacional 3"
-  },
-  {
-   "file": "250.jpg",
-   "day": 9,
-   "caption": "Bahía Lapataia: qui finisce la Ruta 3, a 3.079 km da Buenos Aires e 17.848 dall'Alaska"
-  },
-  {
-   "file": "251.jpg",
-   "day": 9,
-   "caption": "Bahía Lapataia e le montagne sul Canale Beagle"
-  },
-  {
-   "file": "252.jpg",
-   "day": 9,
-   "caption": "Il sentiero sulla riva, tra i faggi australi"
-  },
-  {
-   "file": "253.jpg",
-   "day": 9,
-   "caption": "Il catamarano che ci porta sul Canale Beagle"
-  },
-  {
-   "file": "254.jpg",
-   "day": 9,
-   "caption": "La scia sul canale, con il cielo che si chiude"
-  },
-  {
-   "file": "255.jpg",
-   "day": 9,
-   "caption": "Un'isola del canale, con un rifugio sulla spiaggia"
-  },
-  {
-   "file": "256.jpg",
-   "day": 9,
-   "caption": "La scritta Ushuaia sull'isola"
-  },
-  {
-   "file": "257.jpg",
-   "day": 9,
-   "caption": "Le isole del Beagle e la costa cilena"
-  },
-  {
-   "file": "258.jpg",
-   "day": 9,
-   "caption": "La colonia di cormorani e leoni marini sugli scogli"
-  },
-  {
-   "file": "259.jpg",
-   "day": 9,
-   "caption": "L'isola dei leoni marini, con i cormorani in volo"
-  },
-  {
-   "file": "260.jpg",
-   "day": 9,
-   "caption": "Un cormorano che atterra sulla colonia"
-  },
-  {
-   "file": "261.jpg",
-   "day": 9,
-   "caption": "I cormorani, fitti come una folla"
-  },
-  {
-   "file": "262.jpg",
-   "day": 9,
-   "caption": "Uno scoglio intero ricoperto di cormorani"
-  },
-  {
-   "file": "263.jpg",
-   "day": 9,
-   "caption": "Il Faro Les Eclaireurs, il faro della fine del mondo"
-  },
-  {
-   "file": "264.jpg",
-   "day": 9,
-   "caption": "I cormorani da vicino: sembrano quasi pinguini"
-  },
-  {
-   "file": "265.jpg",
-   "day": 9,
-   "caption": "Uno scoglio con il muschio verde"
-  },
-  {
-   "file": "266.jpg",
-   "day": 9,
-   "caption": "Cormorani e un gabbiano in volo"
-  },
-  {
-   "file": "267.jpg",
-   "day": 9,
-   "caption": "Il faro sull'isolotto, con le montagne nella nebbia"
-  },
-  {
-   "file": "268.jpg",
-   "day": 9,
-   "caption": "Tre cormorani di guardia sullo scoglio"
-  },
-  {
-   "file": "269.jpg",
-   "day": 9,
-   "caption": "Leoni marini ai piedi del faro"
-  },
-  {
-   "file": "270.jpg",
-   "day": 9,
-   "caption": "Il faro contro un pezzo di cielo azzurro"
-  },
-  {
-   "file": "271.jpg",
-   "day": 9,
-   "caption": "I leoni marini che sonnecchiano sulla roccia"
-  },
-  {
-   "file": "272.jpg",
-   "day": 9,
-   "caption": "Un leone marino alza la testa, gli altri dormono"
-  },
-  {
-   "file": "273.jpg",
-   "day": 9,
-   "caption": "Il faro con le montagne innevate sullo sfondo"
-  },
-  {
-   "file": "274.jpg",
-   "day": 9,
-   "caption": "Noi due davanti al faro della fine del mondo"
-  },
-  {
-   "file": "275.jpg",
-   "day": 11,
-   "caption": "Il Café Tortoni, aperto nel 1858 sull'Avenida de Mayo"
-  },
-  {
-   "file": "276.jpg",
-   "day": 11,
-   "caption": "Il lungo salone Belle Époque del Tortoni"
-  },
-  {
-   "file": "277.jpg",
-   "day": 11,
-   "caption": "Borges, Gardel e Alfonsina Storni seduti al loro tavolino"
-  },
-  {
-   "file": "278.jpg",
-   "day": 11,
-   "caption": "Il piccolo palco del Tortoni, per il tango e la poesia"
-  },
-  {
-   "file": "279.jpg",
-   "day": 11,
-   "caption": "Un murale a Palermo Soho"
-  },
-  {
-   "file": "280.jpg",
-   "day": 11,
-   "caption": "Le strade alberate e acciottolate di Palermo Soho"
-  },
-  {
-   "file": "281.jpg",
-   "day": 11,
-   "caption": "Un vicolo tappezzato di manifesti"
-  },
-  {
-   "file": "282.jpg",
-   "day": 11,
-   "caption": "Lucrezia davanti alla scritta Palermo"
-  },
-  {
-   "file": "283.jpg",
-   "day": 11,
-   "caption": "Le facciate colorate di Palermo Soho"
-  },
-  {
-   "file": "284.jpg",
-   "day": 11,
-   "caption": "Una statua sul tetto, sopra una vecchia cisterna"
-  },
-  {
-   "file": "285.jpg",
-   "day": 11,
-   "caption": "Lucrezia sotto le bandierine"
-  },
-  {
-   "file": "286.jpg",
-   "day": 11,
-   "caption": "Las Tres Gracias, pizza a la piedra"
-  },
-  {
-   "file": "287.jpg",
-   "day": 11,
-   "caption": "La Birreria, in una facciata di Palermo"
-  },
-  {
-   "file": "288.jpg",
-   "day": 11,
-   "caption": "La Cantina di Pani, con le piastrelle dipinte"
-  },
-  {
-   "file": "289.jpg",
-   "day": 11,
-   "caption": "Le piastrelle blu della Cantina di Pani"
-  },
-  {
-   "file": "290.jpg",
-   "day": 11,
-   "caption": "Una vecchia facciata, oggi un negozio"
-  },
-  {
-   "file": "291.jpg",
-   "day": 11,
-   "caption": "Un'insegna al neon su un palazzo d'epoca"
-  },
-  {
-   "file": "292.jpg",
-   "day": 11,
-   "caption": "Un edificio in mattoni rossi tra gli alberi"
-  },
-  {
-   "file": "293.jpg",
-   "day": 11,
-   "caption": "L'ingresso del Jardín Botánico"
-  },
-  {
-   "file": "294.jpg",
-   "day": 11,
-   "caption": "Una statua tra le aiuole fiorite"
-  },
-  {
-   "file": "295.jpg",
-   "day": 11,
-   "caption": "La lupa capitolina, un pezzo di Roma a Buenos Aires"
-  },
-  {
-   "file": "296.jpg",
-   "day": 11,
-   "caption": "I vialetti del giardino botanico"
-  },
-  {
-   "file": "297.jpg",
-   "day": 11,
-   "caption": "Il Monumento de los Españoles, sulla strada verso il parco"
-  },
-  {
-   "file": "298.jpg",
-   "day": 11,
-   "caption": "Un viale del Parque Tres de Febrero"
-  },
-  {
-   "file": "299.jpg",
-   "day": 11,
-   "caption": "Un'oca con i suoi pulcini"
-  },
-  {
-   "file": "300.jpg",
-   "day": 11,
-   "caption": "Il ponte bianco sul laghetto del Rosedal"
-  },
-  {
-   "file": "301.jpg",
-   "day": 11,
-   "caption": "Il pergolato del Rosedal"
-  },
-  {
-   "file": "302.jpg",
-   "day": 11,
-   "caption": "Oche e anatroccoli sul laghetto"
-  },
-  {
-   "file": "303.jpg",
-   "day": 11,
-   "caption": "L'Obelisco in fondo alla Diagonal Norte"
-  },
-  {
-   "file": "304.jpg",
-   "day": 12,
-   "caption": "La torretta dei bagnini, Venice Beach al mattino"
-  },
-  {
-   "file": "305.jpg",
-   "day": 12,
-   "caption": "La pista ciclabile lungo la spiaggia"
-  },
-  {
-   "file": "306.jpg",
-   "day": 12,
-   "caption": "Ocean Front Walk, l'angolo con la 29ª"
-  },
-  {
-   "file": "307.jpg",
-   "day": 12,
-   "caption": "Le palme di Venice Beach, con i graffiti in fondo"
-  },
-  {
-   "file": "308.jpg",
-   "day": 12,
-   "caption": "Lo skatepark, sotto le palme"
-  },
-  {
-   "file": "309.jpg",
-   "day": 12,
-   "caption": "Un tuffo nel bowl dello skatepark"
-  },
-  {
-   "file": "310.jpg",
-   "day": 12,
-   "caption": "Gli skater di Venice, con la spiaggia dietro"
-  },
-  {
-   "file": "311.jpg",
-   "day": 12,
-   "caption": "Il lungomare, tra bancarelle e passanti"
-  },
-  {
-   "file": "312.jpg",
-   "day": 12,
-   "caption": "Il murale di Venice sul muro azzurro"
-  },
-  {
-   "file": "313.jpg",
-   "day": 12,
-   "caption": "Il Pacifico dal molo, verso Santa Monica"
-  },
-  {
-   "file": "314.jpg",
-   "day": 12,
-   "caption": "Un'altra torretta, e la spiaggia quasi vuota"
-  },
-  {
-   "file": "315.jpg",
-   "day": 13,
-   "caption": "L'aeroporto di Raiatea: la pista finisce nell'acqua"
-  },
-  {
-   "file": "316.jpg",
-   "day": 13,
-   "caption": "Si parte in barca, dal molo di Raiatea"
-  },
-  {
-   "file": "317.jpg",
-   "day": 13,
-   "caption": "Le barche a vela nella laguna di Raiatea"
-  },
-  {
-   "file": "318.jpg",
-   "day": 13,
-   "caption": "Lucrezia con la corona di fiori, in barca verso Taha'a"
-  },
-  {
-   "file": "319.jpg",
-   "day": 13,
-   "caption": "La costa verde, tra Raiatea e Taha'a"
-  },
-  {
-   "file": "320.jpg",
-   "day": 13,
-   "caption": "Le palme fin sull'acqua"
-  },
-  {
-   "file": "321.jpg",
-   "day": 13,
-   "caption": "Il verde fitto di Taha'a"
-  },
-  {
-   "file": "322.jpg",
-   "day": 13,
-   "caption": "Una capanna sul pontile, ai piedi della montagna"
-  },
-  {
-   "file": "323.jpg",
-   "day": 13,
-   "caption": "La scia della barca tra le due isole"
-  },
-  {
-   "file": "324.jpg",
-   "day": 13,
-   "caption": "Un campanile bianco e rosso in riva alla laguna"
-  },
-  {
-   "file": "325.jpg",
-   "day": 13,
-   "caption": "La chiesa di Taha'a, vista dal mare"
-  },
-  {
-   "file": "326.jpg",
-   "day": 13,
-   "caption": "Il resort che appare in fondo, sul motu"
-  },
-  {
-   "file": "327.jpg",
-   "day": 13,
-   "caption": "L'acqua che cambia colore avvicinandosi al motu"
-  },
-  {
-   "file": "328.jpg",
-   "day": 13,
-   "caption": "Motu Tautau, la nostra isoletta per quattro giorni"
-  },
-  {
-   "file": "329.jpg",
-   "day": 13,
-   "caption": "La fila degli overwater bungalow, da lontano"
-  },
-  {
-   "file": "330.jpg",
-   "day": 13,
-   "caption": "I bungalow sull'acqua, con i tetti di pandano"
-  },
-  {
-   "file": "331.jpg",
-   "day": 13,
-   "caption": "Il turchese della laguna intorno ai bungalow"
-  },
-  {
-   "file": "332.jpg",
-   "day": 13,
-   "caption": "L'accoglienza al Le Taha'a, con il ritratto polinesiano"
-  },
-  {
-   "file": "333.jpg",
-   "day": 13,
-   "caption": "Il pontile di legno tra i bungalow"
-  },
-  {
-   "file": "334.jpg",
-   "day": 13,
-   "caption": "Il molo del resort, con la bandiera"
-  },
-  {
-   "file": "335.jpg",
-   "day": 13,
-   "caption": "Le palme sulla spiaggia del motu"
-  },
-  {
-   "file": "336.jpg",
-   "day": 13,
-   "caption": "I bungalow e, dietro, Bora Bora all'orizzonte"
-  },
-  {
-   "file": "337.jpg",
-   "day": 13,
-   "caption": "La scaletta del nostro bungalow, direttamente in laguna"
-  },
-  {
-   "file": "338.jpg",
-   "day": 13,
-   "caption": "La laguna dal terrazzo del bungalow 24"
-  },
-  {
-   "file": "339.jpg",
-   "day": 13,
-   "caption": "Il letto con i fiori: Maeva, benvenuti"
-  },
-  {
-   "file": "340.jpg",
-   "day": 13,
-   "caption": "La camera, tutta in legno e paglia"
-  },
-  {
-   "file": "341.jpg",
-   "day": 13,
-   "caption": "La finestra sulla laguna, con le bollicine in fresco"
-  },
-  {
-   "file": "342.jpg",
-   "day": 13,
-   "caption": "Lo stesso panorama, un attimo dopo"
-  },
-  {
-   "file": "343.jpg",
-   "day": 13,
-   "caption": "Tartare di tonno, la prima cena al resort"
-  },
-  {
-   "file": "344.jpg",
-   "day": 13,
-   "caption": "Capesante con agrumi e fiori"
-  },
-  {
-   "file": "345.jpg",
-   "day": 13,
-   "caption": "Il pesce del giorno, con verdure e lime"
-  },
-  {
-   "file": "voli-pacifico.jpg",
-   "day": 13,
-   "caption": "Da Ushuaia a Papeete: quattro voli, 25 ore e mezza in aria, 18.809 km",
-   "solo_galleria": true
-  },
-  {
-   "file": "346.jpg",
-   "day": 14,
-   "caption": "La piroga a vela davanti al ristorante, la mattina presto"
-  },
-  {
-   "file": "347.jpg",
-   "day": 14,
-   "caption": "L'arco di legno del ristorante, con le palme in cornice"
-  },
-  {
-   "file": "348.jpg",
-   "day": 14,
-   "caption": "Lucrezia con la corona di fiori, nel giardino del resort"
-  },
-  {
-   "file": "349.jpg",
-   "day": 14,
-   "caption": "Il kayak giallo sotto la tettoia, con Taha'a dietro"
-  },
-  {
-   "file": "350.jpg",
-   "day": 14,
-   "caption": "Le palme piegate dal vento sopra il bar della spiaggia"
-  },
-  {
-   "file": "351.jpg",
-   "day": 14,
-   "caption": "Noi due, con le corone di foglie di cocco intrecciate a mano"
-  },
-  {
-   "file": "352.jpg",
-   "day": 14,
-   "caption": "Le corone appena fatte: la sua di fiori, la mia di foglie"
-  },
-  {
-   "file": "353.jpg",
-   "day": 14,
-   "caption": "Il nostro amico polinesiano apre una noce di cocco"
-  },
-  {
-   "file": "354.jpg",
-   "day": 14,
-   "caption": "Il maestro del cocco, tatuato dai piedi alla fronte"
-  },
-  {
-   "file": "355.jpg",
-   "day": 14,
-   "caption": "Come si sbuccia una noce secca, a mani nude"
-  },
-  {
-   "file": "356.jpg",
-   "day": 14,
-   "caption": "Lucrezia beve l'acqua di cocco direttamente dal frutto"
-  },
-  {
-   "file": "357.jpg",
-   "day": 14,
-   "caption": "Il saluto polinesiano, tra i gusci aperti"
-  },
-  {
-   "file": "358.jpg",
-   "day": 14,
-   "caption": "I sentieri di pietra nera sotto gli alberi"
-  },
-  {
-   "file": "359.jpg",
-   "day": 14,
-   "caption": "Il pontile verso i bungalow, tra le palme"
-  },
-  {
-   "file": "360.jpg",
-   "day": 14,
-   "caption": "Il molo del resort, con le montagne di Taha'a"
-  },
-  {
-   "file": "361.jpg",
-   "day": 14,
-   "caption": "Le canoe a bilanciere del resort, pronte per uscire"
-  },
-  {
-   "file": "362.jpg",
-   "day": 14,
-   "caption": "Un pandano con le radici a trampolo, davanti ai bungalow"
-  },
-  {
-   "file": "363.jpg",
-   "day": 14,
-   "caption": "Un catamarano in laguna, con il cielo che si chiude"
-  },
-  {
-   "file": "364.jpg",
-   "day": 14,
-   "caption": "Il ristorante sugli alberi, di sera"
-  },
-  {
-   "file": "365.jpg",
-   "day": 14,
-   "caption": "I bungalow sull'acqua, illuminati nella notte"
-  },
-  {
-   "file": "366.jpg",
-   "day": 15,
-   "caption": "Il buongiorno dal letto: la laguna dalla finestra del bungalow"
-  },
-  {
-   "file": "367.jpg",
-   "day": 15,
-   "caption": "I bungalow sull'acqua, visti dal kayak"
-  },
-  {
-   "file": "368.jpg",
-   "day": 15,
-   "caption": "In kayak, a due posti, verso gli isolotti"
-  },
-  {
-   "file": "369.jpg",
-   "day": 15,
-   "caption": "Lucrezia pagaia, io fotografo"
-  },
-  {
-   "file": "370.jpg",
-   "day": 15,
-   "caption": "Un pesce farfalla ci viene a guardare, al Coral Garden"
-  },
-  {
-   "file": "371.jpg",
-   "day": 15,
-   "caption": "Giallo e nero tra i coralli"
-  },
-  {
-   "file": "372.jpg",
-   "day": 15,
-   "caption": "Il pesce farfalla da vicino, sott'acqua"
-  },
-  {
-   "file": "373.jpg",
-   "day": 15,
-   "caption": "Il tramonto dalla spiaggia, prima dello show"
-  },
-  {
-   "file": "374.jpg",
-   "day": 15,
-   "caption": "L'ultima luce sul motu"
-  },
-  {
-   "file": "375.jpg",
-   "day": 15,
-   "caption": "Lo show al Polynesian Village: la compagnia di ballo in scena"
-  },
-  {
-   "file": "376.jpg",
-   "day": 15,
-   "caption": "Le danzatrici con le gonne di foglie di cocco"
-  },
-  {
-   "file": "377.jpg",
-   "day": 15,
-   "caption": "Le ballerine, con le corone di fiori"
-  },
-  {
-   "file": "378.jpg",
-   "day": 15,
-   "caption": "La danza tahitiana, a ritmo di tamburi"
-  },
-  {
-   "file": "379.jpg",
-   "day": 15,
-   "caption": "Lucrezia chiamata a ballare con la compagnia"
-  },
-  {
-   "file": "380.jpg",
-   "day": 15,
-   "caption": "Il direttore del resort, tatuato, con il bastone infuocato"
-  },
-  {
-   "file": "381.jpg",
-   "day": 15,
-   "caption": "I tre danzatori col fuoco"
-  },
-  {
-   "file": "382.jpg",
-   "day": 15,
-   "caption": "La torcia che gira, nel buio"
-  },
-  {
-   "file": "383.jpg",
-   "day": 15,
-   "caption": "Il cerchio di fuoco sulla sabbia"
-  },
-  {
-   "file": "384.jpg",
-   "day": 15,
-   "caption": "Lucrezia con il danzatore del fuoco, a fine show"
-  },
-  {
-   "file": "385.jpg",
-   "day": 15,
-   "caption": "Noi due col nostro amico, tatuato dalla testa ai piedi"
-  },
-  {
-   "file": "386.jpg",
-   "day": 15,
-   "caption": "Foto di gruppo con tutta la compagnia"
-  },
-  {
-   "file": "387.jpg",
-   "day": 16,
-   "caption": "Le palme nel vento, dal ristorante sugli alberi"
-  },
-  {
-   "file": "388.jpg",
-   "day": 16,
-   "caption": "Il giardino visto dall'alto, con il ponticello sul laghetto"
-  },
-  {
-   "file": "389.jpg",
-   "day": 16,
-   "caption": "Il ristorante sugli alberi, tra i rami"
-  },
-  {
-   "file": "390.jpg",
-   "day": 16,
-   "caption": "La spiaggia del motu, con Taha'a dietro"
-  },
-  {
-   "file": "391.jpg",
-   "day": 16,
-   "caption": "I bungalow sull'acqua, dalla riva"
-  },
-  {
-   "file": "392.jpg",
-   "day": 16,
-   "caption": "Lucrezia sul paddle, nella laguna piatta"
-  },
-  {
-   "file": "393.jpg",
-   "day": 16,
-   "caption": "Verso gli isolotti, sotto un cielo a pecorelle"
-  },
-  {
-   "file": "394.jpg",
-   "day": 16,
-   "caption": "La tavola sulla sabbia, a fine giro"
-  },
-  {
-   "file": "395.jpg",
-   "day": 17,
-   "caption": "Lucrezia con le carte d'imbarco: upgrade in priority class"
-  },
-  {
-   "file": "396.jpg",
-   "day": 17,
-   "caption": "L'ATR di Air Tahiti sulla pista di Raiatea"
-  },
-  {
-   "file": "397.jpg",
-   "day": 17,
-   "caption": "Lucrezia in pista, davanti al nostro aereo"
-  },
-  {
-   "file": "398.jpg",
-   "day": 17,
-   "caption": "Si sale a bordo, dalla pista"
-  },
-  {
-   "file": "399.jpg",
-   "day": 17,
-   "caption": "L'aeroporto di Bora Bora: due palme su uno scoglio e il monte Otemanu"
-  },
-  {
-   "file": "400.jpg",
-   "day": 17,
-   "caption": "Il cielo si apre, dal catamarano elettrico"
-  },
-  {
-   "file": "401.jpg",
-   "day": 17,
-   "caption": "Il catamarano 100% elettrico del resort"
-  },
-  {
-   "file": "402.jpg",
-   "day": 17,
-   "caption": "Il motu e i bungalow, all'ultima luce"
-  },
-  {
-   "file": "403.jpg",
-   "day": 17,
-   "caption": "Il ristorante sopraelevato, illuminato al tramonto"
-  },
-  {
-   "file": "404.jpg",
-   "day": 17,
-   "caption": "La fila dei bungalow sull'acqua, al crepuscolo"
-  },
-  {
-   "file": "405.jpg",
-   "day": 17,
-   "caption": "I bungalow del Le Bora Bora, dal mare"
-  },
-  {
-   "file": "406.jpg",
-   "day": 17,
-   "caption": "Arrivo al molo del resort, con il cielo rosa"
-  },
-  {
-   "file": "407.jpg",
-   "day": 17,
-   "caption": "L'ingresso del Le Bora Bora by Pearl Resorts"
-  },
-  {
-   "file": "408.jpg",
-   "day": 17,
-   "caption": "Il cielo carico sopra l'Otemanu, dal pontile illuminato"
-  },
-  {
-   "file": "409.jpg",
-   "day": 17,
-   "caption": "Lucrezia sul pontile, la prima sera a Bora Bora"
-  },
-  {
-   "file": "410.jpg",
-   "day": 17,
-   "caption": "Lucrezia sulla scala del ristorante, prima di cena"
-  },
-  {
-   "file": "411.jpg",
-   "day": 18,
-   "caption": "Il buongiorno dal bungalow: pontile, laguna e Otemanu"
-  },
-  {
-   "file": "412.jpg",
-   "day": 18,
-   "caption": "Il pontile di legno che porta ai bungalow"
-  },
-  {
-   "file": "413.jpg",
-   "day": 18,
-   "caption": "I bungalow e il monte Otemanu, al mattino"
-  },
-  {
-   "file": "414.jpg",
-   "day": 18,
-   "caption": "Il sole alto sulla laguna"
-  },
-  {
-   "file": "415.jpg",
-   "day": 18,
-   "caption": "Il pontile principale, verso la spiaggia"
-  },
-  {
-   "file": "416.jpg",
-   "day": 18,
-   "caption": "Il nostro bungalow, sull'acqua trasparente"
-  },
-  {
-   "file": "417.jpg",
-   "day": 18,
-   "caption": "Le nuvole sull'Otemanu"
-  },
-  {
-   "file": "418.jpg",
-   "day": 18,
-   "caption": "I coralli sotto i bungalow, dall'alto"
-  },
-  {
-   "file": "419.jpg",
-   "day": 18,
-   "caption": "La terrazza del bungalow, con la montagna dietro"
-  },
-  {
-   "file": "420.jpg",
-   "day": 18,
-   "caption": "La passerella sulla spiaggia, tra le palme"
-  },
-  {
-   "file": "421.jpg",
-   "day": 18,
-   "caption": "Le pietre in piedi sulla sabbia bianca"
-  },
-  {
-   "file": "422.jpg",
-   "day": 18,
-   "caption": "La passerella e i bungalow, verso l'Otemanu"
-  },
-  {
-   "file": "423.jpg",
-   "day": 18,
-   "caption": "Le palme sulla spiaggia del motu"
-  },
-  {
-   "file": "424.jpg",
-   "day": 18,
-   "caption": "Bungalow e pietre nere, dalla spiaggia"
-  },
-  {
-   "file": "425.jpg",
-   "day": 18,
-   "caption": "La piscina del resort, con la laguna dietro"
-  },
-  {
-   "file": "426.jpg",
-   "day": 18,
-   "caption": "Lucrezia balla con i danzatori di bronzo"
-  },
-  {
-   "file": "427.jpg",
-   "day": 18,
-   "caption": "In kayak, davanti al nostro bungalow"
-  },
-  {
-   "file": "428.jpg",
-   "day": 18,
-   "caption": "Lucrezia pagaia nel turchese, verso l'Otemanu"
-  },
-  {
-   "file": "429.jpg",
-   "day": 18,
-   "caption": "La riva del motu dall'acqua"
-  },
-  {
-   "file": "430.jpg",
-   "day": 18,
-   "caption": "Si cammina nell'acqua bassa, fino alla vita"
-  },
-  {
-   "file": "431.jpg",
-   "day": 18,
-   "caption": "La spiaggia e le palme, dal mare"
-  },
-  {
-   "file": "432.jpg",
-   "day": 18,
-   "caption": "L'acqua trasparente davanti alla spiaggia"
-  },
-  {
-   "file": "433.jpg",
-   "day": 18,
-   "caption": "Io sulla terrazza, con il sole che scende"
-  },
-  {
-   "file": "434.jpg",
-   "day": 18,
-   "caption": "Lucrezia con la corona di fiori fatta da lei"
-  },
-  {
-   "file": "435.jpg",
-   "day": 18,
-   "caption": "Lo show polinesiano: le danzatrici in scena"
-  },
-  {
-   "file": "436.jpg",
-   "day": 18,
-   "caption": "I tamburi e il danzatore in rosso"
-  },
-  {
-   "file": "437.jpg",
-   "day": 18,
-   "caption": "I danzatori col costume di fibre, nella luce del tramonto"
-  },
-  {
-   "file": "438.jpg",
-   "day": 18,
-   "caption": "Lucrezia tra i ballerini, chiamata a danzare"
-  },
-  {
-   "file": "439.jpg",
-   "day": 18,
-   "caption": "La danzatrice con il copricapo di piume"
-  },
-  {
-   "file": "440.jpg",
-   "day": 18,
-   "caption": "La danzatrice, a fine spettacolo"
-  },
-  {
-   "file": "441.jpg",
-   "day": 18,
-   "caption": "La prima sorpresa sotto il pontile: una razza"
-  },
-  {
-   "file": "442.jpg",
-   "day": 18,
-   "caption": "Le razze nell'acqua bassa, sotto le luci notturne"
-  },
-  {
-   "file": "443.jpg",
-   "day": 18,
-   "caption": "Uno squaletto che passa sotto il pontile"
-  },
-  {
-   "file": "444.jpg",
-   "day": 19,
-   "caption": "Lo stagno delle ninfee con la fontana, nel giardino del resort"
-  },
-  {
-   "file": "445.jpg",
-   "day": 19,
-   "caption": "Le ninfee viola, a perdita d'occhio"
-  },
-  {
-   "file": "446.jpg",
-   "day": 19,
-   "caption": "Il vialetto tra le palme"
-  },
-  {
-   "file": "447.jpg",
-   "day": 19,
-   "caption": "Il sentiero di sabbia nell'entroterra dell'isola"
-  },
-  {
-   "file": "448.jpg",
-   "day": 19,
-   "caption": "Il ponticello di legno tra i menhir di pietra"
-  },
-  {
-   "file": "449.jpg",
-   "day": 19,
-   "caption": "Lo scheletro di un dinosauro tra le pietre in piedi"
-  },
-  {
-   "file": "450.jpg",
-   "day": 19,
-   "caption": "Il dinosauro di legno, nel bosco"
-  },
-  {
-   "file": "451.jpg",
-   "day": 19,
-   "caption": "Le pietre in piedi, tra pandani e palme"
-  },
-  {
-   "file": "452.jpg",
-   "day": 19,
-   "caption": "Il piccolo dinosauro che sbuca dal verde"
-  },
-  {
-   "file": "453.jpg",
-   "day": 19,
-   "caption": "Il portale polinesiano, con le ante intagliate"
-  },
-  {
-   "file": "454.jpg",
-   "day": 19,
-   "caption": "I tiki di pietra, in fila tra i bambù"
-  },
-  {
-   "file": "455.jpg",
-   "day": 19,
-   "caption": "I bungalow e l'Otemanu, dal pontile"
-  },
-  {
-   "file": "456.jpg",
-   "day": 19,
-   "caption": "I bungalow sull'acqua, con la montagna dietro"
-  },
-  {
-   "file": "457.jpg",
-   "day": 19,
-   "caption": "La passerella verso i bungalow, sotto il cielo coperto"
-  },
-  {
-   "file": "458.jpg",
-   "day": 19,
-   "caption": "Il pontile curvo, all'ingresso dei bungalow"
-  },
-  {
-   "file": "459.jpg",
-   "day": 19,
-   "caption": "La passerella e l'Otemanu"
-  },
-  {
-   "file": "460.jpg",
-   "day": 19,
-   "caption": "Le due vette dell'Otemanu, dai bungalow"
-  },
-  {
-   "file": "461.jpg",
-   "day": 19,
-   "caption": "Noi due sul pontile, con il resort dietro"
-  },
-  {
-   "file": "462.jpg",
-   "day": 19,
-   "caption": "La dimostrazione dell'ota ika, il piatto tipico polinesiano: il tonno a dadini"
-  },
-  {
-   "file": "463.jpg",
-   "day": 19,
-   "caption": "Si aggiungono le verdure tagliate sottili"
-  },
-  {
-   "file": "464.jpg",
-   "day": 19,
-   "caption": "La ciotola di legno, con pesce e verdure"
-  },
-  {
-   "file": "465.jpg",
-   "day": 19,
-   "caption": "Il cuoco col cappello di foglie spreme il latte di cocco"
-  },
-  {
-   "file": "466.jpg",
-   "day": 19,
-   "caption": "Lucrezia assaggia l'ota ika appena fatto"
-  },
-  {
-   "file": "467.jpg",
-   "day": 19,
-   "caption": "Lucrezia con il suo piatto di ota ika"
-  },
-  {
-   "file": "468.jpg",
-   "day": 19,
-   "caption": "Il mio cappello di foglie di cocco, intrecciato sul momento"
-  },
-  {
-   "file": "469.jpg",
-   "day": 19,
-   "caption": "Noi due con i cappelli di foglie, in laguna"
-  },
-  {
-   "file": "470.jpg",
-   "day": 19,
-   "caption": "Il tramonto sul motu, con le palme in controluce"
-  },
-  {
-   "file": "471.jpg",
-   "day": 20,
-   "caption": "L'Otemanu dalla barca, con il cielo che si apre"
-  },
-  {
-   "file": "472.jpg",
-   "day": 20,
-   "caption": "La laguna mossa dal vento, verso Bora Bora"
-  },
-  {
-   "file": "473.jpg",
-   "day": 20,
-   "caption": "Lucrezia con l'ibisco rosso, nella laguna"
-  },
-  {
-   "file": "474.jpg",
-   "day": 20,
-   "caption": "Due cocktail blu, con la laguna dietro"
-  },
-  {
-   "file": "475.jpg",
-   "day": 20,
-   "caption": "Il cielo rosa sopra i bungalow, al tramonto"
-  },
-  {
-   "file": "476.jpg",
-   "day": 20,
-   "caption": "Le nuvole rosa sull'Otemanu, dalla spiaggia"
-  },
-  {
-   "file": "477.jpg",
-   "day": 20,
-   "caption": "Noi due sulla spiaggia, vestiti di bianco al tramonto"
-  },
-  {
-   "file": "478.jpg",
-   "day": 20,
-   "caption": "La cena romantica sulla spiaggia, apparecchiata per noi"
-  },
-  {
-   "file": "479.jpg",
-   "day": 20,
-   "caption": "Le palme e la piroga, all'ultima luce"
-  }
- ]
+  "trip": "Patagonia & Polinesia 2026",
+  "updated": "2026-10-07",
+  "photos": [
+    {
+      "file": "001.jpg",
+      "day": 1,
+      "caption": "Pronti a partire, Linate alle prime luci"
+    },
+    {
+      "file": "002.jpg",
+      "day": 1,
+      "caption": "Alba dal finestrino, poco dopo il decollo"
+    },
+    {
+      "file": "003.jpg",
+      "day": 1,
+      "caption": "Le Ande innevate viste dall'aereo"
+    },
+    {
+      "file": "004.jpg",
+      "day": 1,
+      "caption": "Tredici ore e mezza dopo, si atterra a Buenos Aires"
+    },
+    {
+      "file": "005.jpg",
+      "day": 2,
+      "caption": "Il Cabildo e i palazzi di Plaza de Mayo"
+    },
+    {
+      "file": "006.jpg",
+      "day": 2,
+      "caption": "La bandiera argentina davanti alla Casa Rosada"
+    },
+    {
+      "file": "007.jpg",
+      "day": 2,
+      "caption": "Il cambio della guardia"
+    },
+    {
+      "file": "008.jpg",
+      "day": 2,
+      "caption": "La tomba di San Martín nella Catedral Metropolitana"
+    },
+    {
+      "file": "009.jpg",
+      "day": 2,
+      "caption": "La cupola della Catedral Metropolitana"
+    },
+    {
+      "file": "010.jpg",
+      "day": 2,
+      "caption": "La Casa Rosada e il monumento a Belgrano"
+    },
+    {
+      "file": "011.jpg",
+      "day": 2,
+      "caption": "Il cielo di Buenos Aires"
+    },
+    {
+      "file": "012.jpg",
+      "day": 2,
+      "caption": "Il murale di Messi sulla strada per La Boca"
+    },
+    {
+      "file": "013.jpg",
+      "day": 2,
+      "caption": "Street art lungo il tragitto"
+    },
+    {
+      "file": "014.jpg",
+      "day": 2,
+      "caption": "La Bombonera, lo stadio del Boca Juniors"
+    },
+    {
+      "file": "015.jpg",
+      "day": 2,
+      "caption": "I colori del Boca sui muri del quartiere"
+    },
+    {
+      "file": "016.jpg",
+      "day": 2,
+      "caption": "L'ingresso del Club Atlético Boca Juniors"
+    },
+    {
+      "file": "017.jpg",
+      "day": 2,
+      "caption": "Murales nel cuore de La Boca"
+    },
+    {
+      "file": "018.jpg",
+      "day": 2,
+      "caption": "\"La Boca resiste y propone\""
+    },
+    {
+      "file": "019.jpg",
+      "day": 2,
+      "caption": "Le bancarelle lungo il Caminito"
+    },
+    {
+      "file": "020.jpg",
+      "day": 2,
+      "caption": "Noi due tra le case di lamiera colorata"
+    },
+    {
+      "file": "021.jpg",
+      "day": 2,
+      "caption": "Un artista di strada al lavoro sul Caminito"
+    },
+    {
+      "file": "022.jpg",
+      "day": 2,
+      "caption": "Le case colorate del Caminito"
+    },
+    {
+      "file": "023.jpg",
+      "day": 2,
+      "caption": "Tavolini e negozi lungo la stradina-museo"
+    },
+    {
+      "file": "024.jpg",
+      "day": 2,
+      "caption": "L'angolo rosso all'imbocco del Caminito"
+    },
+    {
+      "file": "025.jpg",
+      "day": 2,
+      "caption": "República de La Boca"
+    },
+    {
+      "file": "026.jpg",
+      "day": 2,
+      "caption": "Il Rincón del Caminito"
+    },
+    {
+      "file": "027.jpg",
+      "day": 2,
+      "caption": "Il murale della República de La Boca"
+    },
+    {
+      "file": "028.jpg",
+      "day": 2,
+      "caption": "Giallo e blu, i colori del quartiere"
+    },
+    {
+      "file": "029.jpg",
+      "day": 2,
+      "caption": "Maradona che saluta dal balcone"
+    },
+    {
+      "file": "030.jpg",
+      "day": 2,
+      "caption": "Seduti sui gradini del Caminito"
+    },
+    {
+      "file": "031.jpg",
+      "day": 2,
+      "caption": "L'ultimo sguardo al Caminito"
+    },
+    {
+      "file": "032.jpg",
+      "day": 2,
+      "caption": "La Floralis Genérica, a Recoleta"
+    },
+    {
+      "file": "033.jpg",
+      "day": 2,
+      "caption": "Il sole di maggio su una saracinesca di San Telmo"
+    },
+    {
+      "file": "034.jpg",
+      "day": 2,
+      "caption": "Murales lungo Avenida de Mayo"
+    },
+    {
+      "file": "035.jpg",
+      "day": 2,
+      "caption": "Manifesti e street art a San Telmo"
+    },
+    {
+      "file": "036.jpg",
+      "day": 2,
+      "caption": "Le strade acciottolate di San Telmo"
+    },
+    {
+      "file": "037.jpg",
+      "day": 2,
+      "caption": "L'ingresso del Mercado de San Telmo, 1897"
+    },
+    {
+      "file": "038.jpg",
+      "day": 2,
+      "caption": "Dentro il mercato, tra ferro e vetro"
+    },
+    {
+      "file": "039.jpg",
+      "day": 2,
+      "caption": "La struttura Belle Époque del mercato"
+    },
+    {
+      "file": "040.jpg",
+      "day": 2,
+      "caption": "Gli stand gastronomici del mercato"
+    },
+    {
+      "file": "041.jpg",
+      "day": 2,
+      "caption": "Gli ombrelli colorati di San Telmo"
+    },
+    {
+      "file": "042.jpg",
+      "day": 2,
+      "caption": "Cielo di ombrelli"
+    },
+    {
+      "file": "043.jpg",
+      "day": 2,
+      "caption": "Il nostro primo brindisi, a 360 gradi"
+    },
+    {
+      "file": "044.jpg",
+      "day": 2,
+      "caption": "Il Puente de la Mujer di notte, Puerto Madero"
+    },
+    {
+      "file": "045.jpg",
+      "day": 2,
+      "caption": "Le gru del vecchio porto, dopo cena"
+    },
+    {
+      "file": "046.jpg",
+      "day": 2,
+      "caption": "Il pilone del Puente de la Mujer"
+    },
+    {
+      "file": "047.jpg",
+      "day": 3,
+      "caption": "Buon giorno, Plaza de Mayo"
+    },
+    {
+      "file": "048.jpg",
+      "day": 3,
+      "caption": "Il prato davanti alla Casa Rosada"
+    },
+    {
+      "file": "049.jpg",
+      "day": 3,
+      "caption": "La Fragata Sarmiento, a Puerto Madero"
+    },
+    {
+      "file": "050.jpg",
+      "day": 3,
+      "caption": "Le gru dei vecchi docks"
+    },
+    {
+      "file": "051.jpg",
+      "day": 3,
+      "caption": "Seduto su una gru di Puerto Madero"
+    },
+    {
+      "file": "052.jpg",
+      "day": 3,
+      "caption": "Lucrezia e la gru"
+    },
+    {
+      "file": "053.jpg",
+      "day": 3,
+      "caption": "Il lungofiume di Puerto Madero"
+    },
+    {
+      "file": "054.jpg",
+      "day": 3,
+      "caption": "La scultura a Puerto Madero"
+    },
+    {
+      "file": "055.jpg",
+      "day": 3,
+      "caption": "Noi due sul Río de la Plata"
+    },
+    {
+      "file": "056.jpg",
+      "day": 3,
+      "caption": "Il Giardino Giapponese, a Palermo"
+    },
+    {
+      "file": "057.jpg",
+      "day": 3,
+      "caption": "La gru di carta del Giardino Giapponese"
+    },
+    {
+      "file": "058.jpg",
+      "day": 3,
+      "caption": "I torii rossi sul laghetto"
+    },
+    {
+      "file": "059.jpg",
+      "day": 3,
+      "caption": "Il sentiero dei torii"
+    },
+    {
+      "file": "060.jpg",
+      "day": 3,
+      "caption": "Le balconate del teatro diventato libreria"
+    },
+    {
+      "file": "061.jpg",
+      "day": 3,
+      "caption": "El Ateneo Grand Splendid, dal palco"
+    },
+    {
+      "file": "062.jpg",
+      "day": 3,
+      "caption": "La platea piena di libri"
+    },
+    {
+      "file": "063.jpg",
+      "day": 3,
+      "caption": "El Ateneo visto dall'alto"
+    },
+    {
+      "file": "064.jpg",
+      "day": 3,
+      "caption": "La scala d'onore del Teatro Colón"
+    },
+    {
+      "file": "065.jpg",
+      "day": 3,
+      "caption": "Il lucernario del Teatro Colón"
+    },
+    {
+      "file": "066.jpg",
+      "day": 3,
+      "caption": "Una scultura nel foyer del Colón"
+    },
+    {
+      "file": "067.jpg",
+      "day": 3,
+      "caption": "Dettaglio di marmo"
+    },
+    {
+      "file": "068.jpg",
+      "day": 3,
+      "caption": "Il Salón Dorado"
+    },
+    {
+      "file": "069.jpg",
+      "day": 3,
+      "caption": "La cupola del Salón Dorado"
+    },
+    {
+      "file": "070.jpg",
+      "day": 3,
+      "caption": "Lo scalone del Teatro Colón"
+    },
+    {
+      "file": "071.jpg",
+      "day": 3,
+      "caption": "La sala del Teatro Colón, dal palco"
+    },
+    {
+      "file": "072.jpg",
+      "day": 3,
+      "caption": "Il foyer con il tappeto rosso"
+    },
+    {
+      "file": "073.jpg",
+      "day": 3,
+      "caption": "Un bus per Palermo"
+    },
+    {
+      "file": "074.jpg",
+      "day": 3,
+      "caption": "L'Obelisco e le lettere BA"
+    },
+    {
+      "file": "075.jpg",
+      "day": 3,
+      "caption": "Un palazzo di Avenida de Mayo"
+    },
+    {
+      "file": "076.jpg",
+      "day": 3,
+      "caption": "Antico e moderno, nel centro"
+    },
+    {
+      "file": "077.jpg",
+      "day": 3,
+      "caption": "L'ingresso dell'Aljibe"
+    },
+    {
+      "file": "078.jpg",
+      "day": 3,
+      "caption": "Il palco del tango"
+    },
+    {
+      "file": "079.jpg",
+      "day": 3,
+      "caption": "Lucrezia all'Aljibe"
+    },
+    {
+      "file": "080.jpg",
+      "day": 3,
+      "caption": "La sala prima dello spettacolo"
+    },
+    {
+      "file": "081.jpg",
+      "day": 3,
+      "caption": "Tango"
+    },
+    {
+      "file": "082.jpg",
+      "day": 3,
+      "caption": "La danza folklorica"
+    },
+    {
+      "file": "083.jpg",
+      "day": 3,
+      "caption": "La compagnia sul palco"
+    },
+    {
+      "file": "084.jpg",
+      "day": 3,
+      "caption": "I saluti finali"
+    },
+    {
+      "file": "085.jpg",
+      "day": 4,
+      "caption": "Le case di legno di El Calafate"
+    },
+    {
+      "file": "086.jpg",
+      "day": 4,
+      "caption": "Il nostro lodge, in paese"
+    },
+    {
+      "file": "087.jpg",
+      "day": 4,
+      "caption": "La via principale del paese"
+    },
+    {
+      "file": "088.jpg",
+      "day": 4,
+      "caption": "Il centro di El Calafate"
+    },
+    {
+      "file": "089.jpg",
+      "day": 4,
+      "caption": "L'ingresso della Reserva Laguna Nimez"
+    },
+    {
+      "file": "090.jpg",
+      "day": 4,
+      "caption": "Il sentiero tra la steppa"
+    },
+    {
+      "file": "091.jpg",
+      "day": 4,
+      "caption": "Le lagune della riserva"
+    },
+    {
+      "file": "092.jpg",
+      "day": 4,
+      "caption": "Verso il Mirador Lago Argentino"
+    },
+    {
+      "file": "093.jpg",
+      "day": 4,
+      "caption": "Il rifugio per il birdwatching"
+    },
+    {
+      "file": "094.jpg",
+      "day": 4,
+      "caption": "Dalla feritoia del rifugio"
+    },
+    {
+      "file": "095.jpg",
+      "day": 4,
+      "caption": "La laguna dalla finestra del rifugio"
+    },
+    {
+      "file": "096.jpg",
+      "day": 4,
+      "caption": "La riva del Lago Argentino"
+    },
+    {
+      "file": "097.jpg",
+      "day": 4,
+      "caption": "Un'oca andina nella steppa"
+    },
+    {
+      "file": "098.jpg",
+      "day": 4,
+      "caption": "Il cielo della Patagonia"
+    },
+    {
+      "file": "099.jpg",
+      "day": 4,
+      "caption": "Le montagne innevate oltre la laguna"
+    },
+    {
+      "file": "100.jpg",
+      "day": 4,
+      "caption": "Il lago e le Ande sullo sfondo"
+    },
+    {
+      "file": "101.jpg",
+      "day": 4,
+      "caption": "Le cime innevate sul Lago Argentino"
+    },
+    {
+      "file": "102.jpg",
+      "day": 4,
+      "caption": "Noi due sulla passerella, a 360 gradi"
+    },
+    {
+      "file": "103.jpg",
+      "day": 4,
+      "caption": "La laguna specchio, con i pioppi"
+    },
+    {
+      "file": "104.jpg",
+      "day": 4,
+      "caption": "Uccelli acquatici nella riserva"
+    },
+    {
+      "file": "105.jpg",
+      "day": 4,
+      "caption": "Lucrezia sulla panchina, davanti alla laguna"
+    },
+    {
+      "file": "106.jpg",
+      "day": 4,
+      "caption": "La strada che scende verso il lago"
+    },
+    {
+      "file": "107.jpg",
+      "day": 4,
+      "caption": "Un ibis sul tetto, tra le lucine"
+    },
+    {
+      "file": "108.jpg",
+      "day": 4,
+      "caption": "L'ibis dalla faccia nera da vicino"
+    },
+    {
+      "file": "109.jpg",
+      "day": 4,
+      "caption": "La scalinata colorata del paese"
+    },
+    {
+      "file": "110.jpg",
+      "day": 4,
+      "caption": "La casa azzurra, verso sera"
+    },
+    {
+      "file": "111.jpg",
+      "day": 5,
+      "caption": "La strada verso il parco, tra le montagne"
+    },
+    {
+      "file": "112.jpg",
+      "day": 5,
+      "caption": "I primi iceberg solitari sul Lago Argentino"
+    },
+    {
+      "file": "113.jpg",
+      "day": 5,
+      "caption": "L'ingresso del Parco Nazionale Los Glaciares"
+    },
+    {
+      "file": "114.jpg",
+      "day": 5,
+      "caption": "Il fronte del Perito Moreno, con un battello sotto la parete"
+    },
+    {
+      "file": "115.jpg",
+      "day": 5,
+      "caption": "La parete di ghiaccio e le cime dietro"
+    },
+    {
+      "file": "116.jpg",
+      "day": 5,
+      "caption": "I pinnacoli del ghiacciaio da vicino"
+    },
+    {
+      "file": "117.jpg",
+      "day": 5,
+      "caption": "Il fronte visto dalle passerelle"
+    },
+    {
+      "file": "118.jpg",
+      "day": 5,
+      "caption": "Il ghiacciaio e il bosco sulla riva opposta"
+    },
+    {
+      "file": "119.jpg",
+      "day": 5,
+      "caption": "La baia con gli iceberg alla deriva"
+    },
+    {
+      "file": "120.jpg",
+      "day": 5,
+      "caption": "Noi due sulle passerelle, con l'alone del sole"
+    },
+    {
+      "file": "121.jpg",
+      "day": 5,
+      "caption": "La parete lunga cinque chilometri"
+    },
+    {
+      "file": "122.jpg",
+      "day": 5,
+      "caption": "Sul punto panoramico, davanti al ghiacciaio"
+    },
+    {
+      "file": "123.jpg",
+      "day": 5,
+      "caption": "Il Perito Moreno e le montagne innevate"
+    },
+    {
+      "file": "124.jpg",
+      "day": 5,
+      "caption": "Il battello sotto la parete, per capire le proporzioni"
+    },
+    {
+      "file": "125.jpg",
+      "day": 5,
+      "caption": "Il fronte dal lago"
+    },
+    {
+      "file": "126.jpg",
+      "day": 5,
+      "caption": "Un iceberg azzurro alla deriva"
+    },
+    {
+      "file": "127.jpg",
+      "day": 5,
+      "caption": "Ghiaccio e nuvole sul lago"
+    },
+    {
+      "file": "128.jpg",
+      "day": 5,
+      "caption": "Le cime che dominano il ghiacciaio"
+    },
+    {
+      "file": "129.jpg",
+      "day": 5,
+      "caption": "L'iceberg e il cielo carico"
+    },
+    {
+      "file": "130.jpg",
+      "day": 5,
+      "caption": "Noi due a prua, verso il ghiacciaio"
+    },
+    {
+      "file": "131.jpg",
+      "day": 5,
+      "caption": "Il ghiacciaio che si perde all'orizzonte"
+    },
+    {
+      "file": "132.jpg",
+      "day": 5,
+      "caption": "Sotto la parete, a poche decine di metri"
+    },
+    {
+      "file": "133.jpg",
+      "day": 5,
+      "caption": "Il profilo del fronte dal catamarano"
+    },
+    {
+      "file": "134.jpg",
+      "day": 5,
+      "caption": "L'ultimo iceberg prima del rientro"
+    },
+    {
+      "file": "135.jpg",
+      "day": 5,
+      "caption": "Il ghiaccio azzurro da vicino"
+    },
+    {
+      "file": "136.jpg",
+      "day": 5,
+      "caption": "L'agnello arrosto consigliato da Ariel"
+    },
+    {
+      "file": "137.jpg",
+      "day": 6,
+      "caption": "Punta Bandera, il porto di partenza sul Lago Argentino"
+    },
+    {
+      "file": "138.jpg",
+      "day": 6,
+      "caption": "Il catamarano che ci porta su per il Brazo Norte"
+    },
+    {
+      "file": "139.jpg",
+      "day": 6,
+      "caption": "Il primo iceberg, sotto le pareti di roccia"
+    },
+    {
+      "file": "140.jpg",
+      "day": 6,
+      "caption": "La doppia scia dello scafo, verso nord"
+    },
+    {
+      "file": "141.jpg",
+      "day": 6,
+      "caption": "Prua verso le montagne innevate"
+    },
+    {
+      "file": "142.jpg",
+      "day": 6,
+      "caption": "In fondo al braccio compare il fronte dell'Upsala"
+    },
+    {
+      "file": "143.jpg",
+      "day": 6,
+      "caption": "Ghiaccio alla deriva davanti al ghiacciaio"
+    },
+    {
+      "file": "144.jpg",
+      "day": 6,
+      "caption": "L'Upsala incastrato tra le montagne"
+    },
+    {
+      "file": "145.jpg",
+      "day": 6,
+      "caption": "La lingua di ghiaccio che scende fino al lago"
+    },
+    {
+      "file": "146.jpg",
+      "day": 6,
+      "caption": "Un iceberg azzurro davanti alla parete"
+    },
+    {
+      "file": "147.jpg",
+      "day": 6,
+      "caption": "Il fronte dell'Upsala nella foschia del mattino"
+    },
+    {
+      "file": "148.jpg",
+      "day": 6,
+      "caption": "Ghiaccio in primo piano, cime sullo sfondo"
+    },
+    {
+      "file": "149.jpg",
+      "day": 6,
+      "caption": "Quanto è largo il fronte dell'Upsala"
+    },
+    {
+      "file": "150.jpg",
+      "day": 6,
+      "caption": "In prua, con l'aria gelida addosso"
+    },
+    {
+      "file": "151.jpg",
+      "day": 6,
+      "caption": "Un ghiacciaio sospeso tra le rocce scure"
+    },
+    {
+      "file": "152.jpg",
+      "day": 6,
+      "caption": "Ghiaccio che scende dalla montagna fin quasi al bosco"
+    },
+    {
+      "file": "153.jpg",
+      "day": 6,
+      "caption": "La parete azzurra vista dall'acqua"
+    },
+    {
+      "file": "154.jpg",
+      "day": 6,
+      "caption": "La baia dello Spegazzini si apre davanti a noi"
+    },
+    {
+      "file": "155.jpg",
+      "day": 6,
+      "caption": "L'approdo dello Spegazzini"
+    },
+    {
+      "file": "156.jpg",
+      "day": 6,
+      "caption": "Pranzo al rifugio, con il ghiacciaio dalla vetrata"
+    },
+    {
+      "file": "157.jpg",
+      "day": 6,
+      "caption": "Le coordinate del rifugio, 50°13'36.3\"S 73°17'33.1\"W"
+    },
+    {
+      "file": "158.jpg",
+      "day": 6,
+      "caption": "Il catamarano ormeggiato, visto dalla passerella panoramica"
+    },
+    {
+      "file": "159.jpg",
+      "day": 6,
+      "caption": "Il pontile del rifugio, sotto la collinetta"
+    },
+    {
+      "file": "160.jpg",
+      "day": 6,
+      "caption": "La riva di sassi e il rifugio sopra il lago"
+    },
+    {
+      "file": "161.jpg",
+      "day": 6,
+      "caption": "Il fronte dello Spegazzini appoggiato alla roccia"
+    },
+    {
+      "file": "162.jpg",
+      "day": 6,
+      "caption": "I seracchi che si accavallano scendendo"
+    },
+    {
+      "file": "163.jpg",
+      "day": 6,
+      "caption": "La parete altissima, da pochi metri"
+    },
+    {
+      "file": "164.jpg",
+      "day": 6,
+      "caption": "Guglie di ghiaccio contro il cielo"
+    },
+    {
+      "file": "165.jpg",
+      "day": 6,
+      "caption": "I crepacci azzurri, da vicino"
+    },
+    {
+      "file": "166.jpg",
+      "day": 6,
+      "caption": "Il ghiaccio che sembra un'onda ferma"
+    },
+    {
+      "file": "167.jpg",
+      "day": 6,
+      "caption": "L'onda di ghiaccio dello Spegazzini"
+    },
+    {
+      "file": "168.jpg",
+      "day": 6,
+      "caption": "L'ultimo iceberg prima di rimettere la prua verso casa"
+    },
+    {
+      "file": "169.jpg",
+      "day": 6,
+      "caption": "Noi due davanti allo Spegazzini, congelati e contenti"
+    },
+    {
+      "file": "170.jpg",
+      "day": 6,
+      "caption": "Si rientra a Punta Bandera"
+    },
+    {
+      "file": "giroghiacciai.jpg",
+      "day": 6,
+      "caption": "Il nostro itinerario sul Lago Argentino: da El Calafate a Punta Bandera, poi in barca fino all'Upsala e allo Spegazzini",
+      "solo_galleria": true
+    },
+    {
+      "file": "171.jpg",
+      "day": 7,
+      "caption": "Il fuoco dell'asador, acceso appena arrivati"
+    },
+    {
+      "file": "172.jpg",
+      "day": 7,
+      "caption": "Un vecchio carro all'ingresso dell'estancia"
+    },
+    {
+      "file": "173.jpg",
+      "day": 7,
+      "caption": "La strada che entra nella valle"
+    },
+    {
+      "file": "174.jpg",
+      "day": 7,
+      "caption": "La chata, il carro con cui si portava la lana"
+    },
+    {
+      "file": "175.jpg",
+      "day": 7,
+      "caption": "Il nome dell'estancia, scritto sul fianco del carro"
+    },
+    {
+      "file": "176.jpg",
+      "day": 7,
+      "caption": "Le cime innevate oltre il recinto"
+    },
+    {
+      "file": "177.jpg",
+      "day": 7,
+      "caption": "Una ruota di carro appoggiata al corral"
+    },
+    {
+      "file": "178.jpg",
+      "day": 7,
+      "caption": "Il sentiero che porta al casco"
+    },
+    {
+      "file": "179.jpg",
+      "day": 7,
+      "caption": "Le pecore nel corral, con le Ande dietro"
+    },
+    {
+      "file": "180.jpg",
+      "day": 7,
+      "caption": "Gli alberi piantati a riparo dal vento"
+    },
+    {
+      "file": "181.jpg",
+      "day": 7,
+      "caption": "Una delle case dell'estancia, sotto i rami"
+    },
+    {
+      "file": "182.jpg",
+      "day": 7,
+      "caption": "I cavalli pronti per l'escursione"
+    },
+    {
+      "file": "183.jpg",
+      "day": 7,
+      "caption": "Il corral di legno e la montagna"
+    },
+    {
+      "file": "184.jpg",
+      "day": 7,
+      "caption": "Il gaucho che porta il gregge, in una nuvola di polvere"
+    },
+    {
+      "file": "185.jpg",
+      "day": 7,
+      "caption": "Il gaucho a cavallo davanti al galpón"
+    },
+    {
+      "file": "186.jpg",
+      "day": 7,
+      "caption": "In sella, tra le orecchie del cavallo"
+    },
+    {
+      "file": "187.jpg",
+      "day": 7,
+      "caption": "Si parte a cavallo, in fila indiana"
+    },
+    {
+      "file": "188.jpg",
+      "day": 7,
+      "caption": "Verso il lago, con la fila davanti"
+    },
+    {
+      "file": "189.jpg",
+      "day": 7,
+      "caption": "Il cielo enorme sopra la steppa"
+    },
+    {
+      "file": "190.jpg",
+      "day": 7,
+      "caption": "La pista che costeggia l'acqua"
+    },
+    {
+      "file": "191.jpg",
+      "day": 7,
+      "caption": "Lucrezia saluta, davanti al lago"
+    },
+    {
+      "file": "192.jpg",
+      "day": 7,
+      "caption": "La valle che si apre verso il braccio del lago"
+    },
+    {
+      "file": "193.jpg",
+      "day": 7,
+      "caption": "Le montagne riflesse nell'acqua ferma"
+    },
+    {
+      "file": "194.jpg",
+      "day": 7,
+      "caption": "Uno specchio perfetto, senza un filo di vento"
+    },
+    {
+      "file": "195.jpg",
+      "day": 7,
+      "caption": "La laguna e le Ande, dal punto più alto"
+    },
+    {
+      "file": "196.jpg",
+      "day": 7,
+      "caption": "Nuvole doppie, sopra e sotto"
+    },
+    {
+      "file": "197.jpg",
+      "day": 7,
+      "caption": "Il picco e il suo riflesso"
+    },
+    {
+      "file": "198.jpg",
+      "day": 7,
+      "caption": "Le pecore al pascolo dietro il galpón"
+    },
+    {
+      "file": "199.jpg",
+      "day": 7,
+      "caption": "La dimostrazione di tosatura, nel galpón del 1917"
+    },
+    {
+      "file": "200.jpg",
+      "day": 7,
+      "caption": "La pista del ritorno, lungo il lago"
+    },
+    {
+      "file": "201.jpg",
+      "day": 7,
+      "caption": "L'estancia vista dal prato, con le Ande dietro"
+    },
+    {
+      "file": "202.jpg",
+      "day": 7,
+      "caption": "Il cartello dell'Estancia Nibepo Aike"
+    },
+    {
+      "file": "203.jpg",
+      "day": 7,
+      "caption": "L'ultima cima prima di rientrare a El Calafate"
+    },
+    {
+      "file": "204.jpg",
+      "day": 8,
+      "caption": "Dal finestrino, le montagne e il Canale Beagle prima dell'atterraggio"
+    },
+    {
+      "file": "205.jpg",
+      "day": 8,
+      "caption": "Appena atterrati a Ushuaia, freddo e sole"
+    },
+    {
+      "file": "206.jpg",
+      "day": 8,
+      "caption": "Le navi rompighiaccio ormeggiate al porto"
+    },
+    {
+      "file": "207.jpg",
+      "day": 8,
+      "caption": "Il porto di Ushuaia, con le Ande sullo sfondo"
+    },
+    {
+      "file": "208.jpg",
+      "day": 8,
+      "caption": "Le casette colorate lungo il porto"
+    },
+    {
+      "file": "209.jpg",
+      "day": 8,
+      "caption": "Un murale sulle scale che salgono dal porto"
+    },
+    {
+      "file": "210.jpg",
+      "day": 8,
+      "caption": "La Prefectura sul lungomare"
+    },
+    {
+      "file": "211.jpg",
+      "day": 8,
+      "caption": "L'Area Naval Austral dell'Armada Argentina"
+    },
+    {
+      "file": "212.jpg",
+      "day": 8,
+      "caption": "Il cartello della Base Naval, ricoperto di adesivi"
+    },
+    {
+      "file": "213.jpg",
+      "day": 8,
+      "caption": "Una vecchia barca nel cortile del Presidio"
+    },
+    {
+      "file": "214.jpg",
+      "day": 8,
+      "caption": "Uno dei padiglioni della prigione"
+    },
+    {
+      "file": "215.jpg",
+      "day": 8,
+      "caption": "La pianta del Presidio, cinque bracci attorno a un corpo centrale"
+    },
+    {
+      "file": "216.jpg",
+      "day": 8,
+      "caption": "Una stufa in mezzo al corridoio, l'unico riscaldamento"
+    },
+    {
+      "file": "217.jpg",
+      "day": 8,
+      "caption": "Una cella dipinta, con il detenuto a righe"
+    },
+    {
+      "file": "218.jpg",
+      "day": 8,
+      "caption": "Un'altra cella, con un volto sulla parete"
+    },
+    {
+      "file": "219.jpg",
+      "day": 8,
+      "caption": "Il braccio su due piani, visto dalla balconata"
+    },
+    {
+      "file": "220.jpg",
+      "day": 8,
+      "caption": "Il corpo centrale, dove si incontrano i bracci"
+    },
+    {
+      "file": "221.jpg",
+      "day": 8,
+      "caption": "L'ingresso del padiglione 1, con il detenuto di guardia"
+    },
+    {
+      "file": "222.jpg",
+      "day": 8,
+      "caption": "I pinguini dipinti del museo"
+    },
+    {
+      "file": "223.jpg",
+      "day": 8,
+      "caption": "Il braccio lasciato com'era, con le porte delle celle"
+    },
+    {
+      "file": "224.jpg",
+      "day": 8,
+      "caption": "Lucrezia dietro le sbarre del Presidio"
+    },
+    {
+      "file": "225.jpg",
+      "day": 8,
+      "caption": "Il lavatoio della prigione"
+    },
+    {
+      "file": "226.jpg",
+      "day": 8,
+      "caption": "Le navi della marina nel porto, all'ora del tramonto"
+    },
+    {
+      "file": "227.jpg",
+      "day": 8,
+      "caption": "Un aereo che scende sul Canale Beagle"
+    },
+    {
+      "file": "228.jpg",
+      "day": 8,
+      "caption": "La Base Naval Ushuaia sotto il Monte Olivia"
+    },
+    {
+      "file": "229.jpg",
+      "day": 8,
+      "caption": "La baia al tramonto, con l'acqua ferma"
+    },
+    {
+      "file": "230.jpg",
+      "day": 8,
+      "caption": "Le case sul porto, riflesse nella baia"
+    },
+    {
+      "file": "231.jpg",
+      "day": 8,
+      "caption": "Il monumento all'Antartide Argentina"
+    },
+    {
+      "file": "232.jpg",
+      "day": 8,
+      "caption": "I gabbiani sul prato del lungomare"
+    },
+    {
+      "file": "233.jpg",
+      "day": 8,
+      "caption": "Il porto e le montagne innevate con la luce della sera"
+    },
+    {
+      "file": "234.jpg",
+      "day": 8,
+      "caption": "Casa Sartini, uno degli edifici storici del centro"
+    },
+    {
+      "file": "235.jpg",
+      "day": 8,
+      "caption": "Il pontile del porto, all'ultima luce"
+    },
+    {
+      "file": "236.jpg",
+      "day": 8,
+      "caption": "La strada del centro, con il bus del Presidio"
+    },
+    {
+      "file": "237.jpg",
+      "day": 9,
+      "caption": "L'alba della fine del mondo, dalla finestra della camera"
+    },
+    {
+      "file": "238.jpg",
+      "day": 9,
+      "caption": "Colazione davanti al cielo rosa"
+    },
+    {
+      "file": "239.jpg",
+      "day": 9,
+      "caption": "La Estación Fin del Mundo"
+    },
+    {
+      "file": "240.jpg",
+      "day": 9,
+      "caption": "Una vecchia macchina a vapore davanti alla stazione"
+    },
+    {
+      "file": "241.jpg",
+      "day": 9,
+      "caption": "La locomotiva verde, già in pressione"
+    },
+    {
+      "file": "242.jpg",
+      "day": 9,
+      "caption": "Il muso del trenino sui binari"
+    },
+    {
+      "file": "243.jpg",
+      "day": 9,
+      "caption": "Il treno che parte, con la montagna innevata dietro"
+    },
+    {
+      "file": "244.jpg",
+      "day": 9,
+      "caption": "La locomotiva di testa, con la bandiera argentina"
+    },
+    {
+      "file": "245.jpg",
+      "day": 9,
+      "caption": "La valle del fiume Pipo, tra torbiere e faggi"
+    },
+    {
+      "file": "246.jpg",
+      "day": 9,
+      "caption": "Un carrello per le pietre, dai tempi del treno dei prigionieri"
+    },
+    {
+      "file": "247.jpg",
+      "day": 9,
+      "caption": "Alla stazione del Parco Nazionale Tierra del Fuego"
+    },
+    {
+      "file": "248.jpg",
+      "day": 9,
+      "caption": "Il cartello della Ruta 3, al capolinea"
+    },
+    {
+      "file": "249.jpg",
+      "day": 9,
+      "caption": "Tierra del Fuego, Ruta Nacional 3"
+    },
+    {
+      "file": "250.jpg",
+      "day": 9,
+      "caption": "Bahía Lapataia: qui finisce la Ruta 3, a 3.079 km da Buenos Aires e 17.848 dall'Alaska"
+    },
+    {
+      "file": "251.jpg",
+      "day": 9,
+      "caption": "Bahía Lapataia e le montagne sul Canale Beagle"
+    },
+    {
+      "file": "252.jpg",
+      "day": 9,
+      "caption": "Il sentiero sulla riva, tra i faggi australi"
+    },
+    {
+      "file": "253.jpg",
+      "day": 9,
+      "caption": "Il catamarano che ci porta sul Canale Beagle"
+    },
+    {
+      "file": "254.jpg",
+      "day": 9,
+      "caption": "La scia sul canale, con il cielo che si chiude"
+    },
+    {
+      "file": "255.jpg",
+      "day": 9,
+      "caption": "Un'isola del canale, con un rifugio sulla spiaggia"
+    },
+    {
+      "file": "256.jpg",
+      "day": 9,
+      "caption": "La scritta Ushuaia sull'isola"
+    },
+    {
+      "file": "257.jpg",
+      "day": 9,
+      "caption": "Le isole del Beagle e la costa cilena"
+    },
+    {
+      "file": "258.jpg",
+      "day": 9,
+      "caption": "La colonia di cormorani e leoni marini sugli scogli"
+    },
+    {
+      "file": "259.jpg",
+      "day": 9,
+      "caption": "L'isola dei leoni marini, con i cormorani in volo"
+    },
+    {
+      "file": "260.jpg",
+      "day": 9,
+      "caption": "Un cormorano che atterra sulla colonia"
+    },
+    {
+      "file": "261.jpg",
+      "day": 9,
+      "caption": "I cormorani, fitti come una folla"
+    },
+    {
+      "file": "262.jpg",
+      "day": 9,
+      "caption": "Uno scoglio intero ricoperto di cormorani"
+    },
+    {
+      "file": "263.jpg",
+      "day": 9,
+      "caption": "Il Faro Les Eclaireurs, il faro della fine del mondo"
+    },
+    {
+      "file": "264.jpg",
+      "day": 9,
+      "caption": "I cormorani da vicino: sembrano quasi pinguini"
+    },
+    {
+      "file": "265.jpg",
+      "day": 9,
+      "caption": "Uno scoglio con il muschio verde"
+    },
+    {
+      "file": "266.jpg",
+      "day": 9,
+      "caption": "Cormorani e un gabbiano in volo"
+    },
+    {
+      "file": "267.jpg",
+      "day": 9,
+      "caption": "Il faro sull'isolotto, con le montagne nella nebbia"
+    },
+    {
+      "file": "268.jpg",
+      "day": 9,
+      "caption": "Tre cormorani di guardia sullo scoglio"
+    },
+    {
+      "file": "269.jpg",
+      "day": 9,
+      "caption": "Leoni marini ai piedi del faro"
+    },
+    {
+      "file": "270.jpg",
+      "day": 9,
+      "caption": "Il faro contro un pezzo di cielo azzurro"
+    },
+    {
+      "file": "271.jpg",
+      "day": 9,
+      "caption": "I leoni marini che sonnecchiano sulla roccia"
+    },
+    {
+      "file": "272.jpg",
+      "day": 9,
+      "caption": "Un leone marino alza la testa, gli altri dormono"
+    },
+    {
+      "file": "273.jpg",
+      "day": 9,
+      "caption": "Il faro con le montagne innevate sullo sfondo"
+    },
+    {
+      "file": "274.jpg",
+      "day": 9,
+      "caption": "Noi due davanti al faro della fine del mondo"
+    },
+    {
+      "file": "275.jpg",
+      "day": 11,
+      "caption": "Il Café Tortoni, aperto nel 1858 sull'Avenida de Mayo"
+    },
+    {
+      "file": "276.jpg",
+      "day": 11,
+      "caption": "Il lungo salone Belle Époque del Tortoni"
+    },
+    {
+      "file": "277.jpg",
+      "day": 11,
+      "caption": "Borges, Gardel e Alfonsina Storni seduti al loro tavolino"
+    },
+    {
+      "file": "278.jpg",
+      "day": 11,
+      "caption": "Il piccolo palco del Tortoni, per il tango e la poesia"
+    },
+    {
+      "file": "279.jpg",
+      "day": 11,
+      "caption": "Un murale a Palermo Soho"
+    },
+    {
+      "file": "280.jpg",
+      "day": 11,
+      "caption": "Le strade alberate e acciottolate di Palermo Soho"
+    },
+    {
+      "file": "281.jpg",
+      "day": 11,
+      "caption": "Un vicolo tappezzato di manifesti"
+    },
+    {
+      "file": "282.jpg",
+      "day": 11,
+      "caption": "Lucrezia davanti alla scritta Palermo"
+    },
+    {
+      "file": "283.jpg",
+      "day": 11,
+      "caption": "Le facciate colorate di Palermo Soho"
+    },
+    {
+      "file": "284.jpg",
+      "day": 11,
+      "caption": "Una statua sul tetto, sopra una vecchia cisterna"
+    },
+    {
+      "file": "285.jpg",
+      "day": 11,
+      "caption": "Lucrezia sotto le bandierine"
+    },
+    {
+      "file": "286.jpg",
+      "day": 11,
+      "caption": "Las Tres Gracias, pizza a la piedra"
+    },
+    {
+      "file": "287.jpg",
+      "day": 11,
+      "caption": "La Birreria, in una facciata di Palermo"
+    },
+    {
+      "file": "288.jpg",
+      "day": 11,
+      "caption": "La Cantina di Pani, con le piastrelle dipinte"
+    },
+    {
+      "file": "289.jpg",
+      "day": 11,
+      "caption": "Le piastrelle blu della Cantina di Pani"
+    },
+    {
+      "file": "290.jpg",
+      "day": 11,
+      "caption": "Una vecchia facciata, oggi un negozio"
+    },
+    {
+      "file": "291.jpg",
+      "day": 11,
+      "caption": "Un'insegna al neon su un palazzo d'epoca"
+    },
+    {
+      "file": "292.jpg",
+      "day": 11,
+      "caption": "Un edificio in mattoni rossi tra gli alberi"
+    },
+    {
+      "file": "293.jpg",
+      "day": 11,
+      "caption": "L'ingresso del Jardín Botánico"
+    },
+    {
+      "file": "294.jpg",
+      "day": 11,
+      "caption": "Una statua tra le aiuole fiorite"
+    },
+    {
+      "file": "295.jpg",
+      "day": 11,
+      "caption": "La lupa capitolina, un pezzo di Roma a Buenos Aires"
+    },
+    {
+      "file": "296.jpg",
+      "day": 11,
+      "caption": "I vialetti del giardino botanico"
+    },
+    {
+      "file": "297.jpg",
+      "day": 11,
+      "caption": "Il Monumento de los Españoles, sulla strada verso il parco"
+    },
+    {
+      "file": "298.jpg",
+      "day": 11,
+      "caption": "Un viale del Parque Tres de Febrero"
+    },
+    {
+      "file": "299.jpg",
+      "day": 11,
+      "caption": "Un'oca con i suoi pulcini"
+    },
+    {
+      "file": "300.jpg",
+      "day": 11,
+      "caption": "Il ponte bianco sul laghetto del Rosedal"
+    },
+    {
+      "file": "301.jpg",
+      "day": 11,
+      "caption": "Il pergolato del Rosedal"
+    },
+    {
+      "file": "302.jpg",
+      "day": 11,
+      "caption": "Oche e anatroccoli sul laghetto"
+    },
+    {
+      "file": "303.jpg",
+      "day": 11,
+      "caption": "L'Obelisco in fondo alla Diagonal Norte"
+    },
+    {
+      "file": "304.jpg",
+      "day": 12,
+      "caption": "La torretta dei bagnini, Venice Beach al mattino"
+    },
+    {
+      "file": "305.jpg",
+      "day": 12,
+      "caption": "La pista ciclabile lungo la spiaggia"
+    },
+    {
+      "file": "306.jpg",
+      "day": 12,
+      "caption": "Ocean Front Walk, l'angolo con la 29ª"
+    },
+    {
+      "file": "307.jpg",
+      "day": 12,
+      "caption": "Le palme di Venice Beach, con i graffiti in fondo"
+    },
+    {
+      "file": "308.jpg",
+      "day": 12,
+      "caption": "Lo skatepark, sotto le palme"
+    },
+    {
+      "file": "309.jpg",
+      "day": 12,
+      "caption": "Un tuffo nel bowl dello skatepark"
+    },
+    {
+      "file": "310.jpg",
+      "day": 12,
+      "caption": "Gli skater di Venice, con la spiaggia dietro"
+    },
+    {
+      "file": "311.jpg",
+      "day": 12,
+      "caption": "Il lungomare, tra bancarelle e passanti"
+    },
+    {
+      "file": "312.jpg",
+      "day": 12,
+      "caption": "Il murale di Venice sul muro azzurro"
+    },
+    {
+      "file": "313.jpg",
+      "day": 12,
+      "caption": "Il Pacifico dal molo, verso Santa Monica"
+    },
+    {
+      "file": "314.jpg",
+      "day": 12,
+      "caption": "Un'altra torretta, e la spiaggia quasi vuota"
+    },
+    {
+      "file": "315.jpg",
+      "day": 13,
+      "caption": "L'aeroporto di Raiatea: la pista finisce nell'acqua"
+    },
+    {
+      "file": "316.jpg",
+      "day": 13,
+      "caption": "Si parte in barca, dal molo di Raiatea"
+    },
+    {
+      "file": "317.jpg",
+      "day": 13,
+      "caption": "Le barche a vela nella laguna di Raiatea"
+    },
+    {
+      "file": "318.jpg",
+      "day": 13,
+      "caption": "Lucrezia con la corona di fiori, in barca verso Taha'a"
+    },
+    {
+      "file": "319.jpg",
+      "day": 13,
+      "caption": "La costa verde, tra Raiatea e Taha'a"
+    },
+    {
+      "file": "320.jpg",
+      "day": 13,
+      "caption": "Le palme fin sull'acqua"
+    },
+    {
+      "file": "321.jpg",
+      "day": 13,
+      "caption": "Il verde fitto di Taha'a"
+    },
+    {
+      "file": "322.jpg",
+      "day": 13,
+      "caption": "Una capanna sul pontile, ai piedi della montagna"
+    },
+    {
+      "file": "323.jpg",
+      "day": 13,
+      "caption": "La scia della barca tra le due isole"
+    },
+    {
+      "file": "324.jpg",
+      "day": 13,
+      "caption": "Un campanile bianco e rosso in riva alla laguna"
+    },
+    {
+      "file": "325.jpg",
+      "day": 13,
+      "caption": "La chiesa di Taha'a, vista dal mare"
+    },
+    {
+      "file": "326.jpg",
+      "day": 13,
+      "caption": "Il resort che appare in fondo, sul motu"
+    },
+    {
+      "file": "327.jpg",
+      "day": 13,
+      "caption": "L'acqua che cambia colore avvicinandosi al motu"
+    },
+    {
+      "file": "328.jpg",
+      "day": 13,
+      "caption": "Motu Tautau, la nostra isoletta per quattro giorni"
+    },
+    {
+      "file": "329.jpg",
+      "day": 13,
+      "caption": "La fila degli overwater bungalow, da lontano"
+    },
+    {
+      "file": "330.jpg",
+      "day": 13,
+      "caption": "I bungalow sull'acqua, con i tetti di pandano"
+    },
+    {
+      "file": "331.jpg",
+      "day": 13,
+      "caption": "Il turchese della laguna intorno ai bungalow"
+    },
+    {
+      "file": "332.jpg",
+      "day": 13,
+      "caption": "L'accoglienza al Le Taha'a, con il ritratto polinesiano"
+    },
+    {
+      "file": "333.jpg",
+      "day": 13,
+      "caption": "Il pontile di legno tra i bungalow"
+    },
+    {
+      "file": "334.jpg",
+      "day": 13,
+      "caption": "Il molo del resort, con la bandiera"
+    },
+    {
+      "file": "335.jpg",
+      "day": 13,
+      "caption": "Le palme sulla spiaggia del motu"
+    },
+    {
+      "file": "336.jpg",
+      "day": 13,
+      "caption": "I bungalow e, dietro, Bora Bora all'orizzonte"
+    },
+    {
+      "file": "337.jpg",
+      "day": 13,
+      "caption": "La scaletta del nostro bungalow, direttamente in laguna"
+    },
+    {
+      "file": "338.jpg",
+      "day": 13,
+      "caption": "La laguna dal terrazzo del bungalow 24"
+    },
+    {
+      "file": "339.jpg",
+      "day": 13,
+      "caption": "Il letto con i fiori: Maeva, benvenuti"
+    },
+    {
+      "file": "340.jpg",
+      "day": 13,
+      "caption": "La camera, tutta in legno e paglia"
+    },
+    {
+      "file": "341.jpg",
+      "day": 13,
+      "caption": "La finestra sulla laguna, con le bollicine in fresco"
+    },
+    {
+      "file": "342.jpg",
+      "day": 13,
+      "caption": "Lo stesso panorama, un attimo dopo"
+    },
+    {
+      "file": "343.jpg",
+      "day": 13,
+      "caption": "Tartare di tonno, la prima cena al resort"
+    },
+    {
+      "file": "344.jpg",
+      "day": 13,
+      "caption": "Capesante con agrumi e fiori"
+    },
+    {
+      "file": "345.jpg",
+      "day": 13,
+      "caption": "Il pesce del giorno, con verdure e lime"
+    },
+    {
+      "file": "voli-pacifico.jpg",
+      "day": 13,
+      "caption": "Da Ushuaia a Papeete: quattro voli, 25 ore e mezza in aria, 18.809 km",
+      "solo_galleria": true
+    },
+    {
+      "file": "346.jpg",
+      "day": 14,
+      "caption": "La piroga a vela davanti al ristorante, la mattina presto"
+    },
+    {
+      "file": "347.jpg",
+      "day": 14,
+      "caption": "L'arco di legno del ristorante, con le palme in cornice"
+    },
+    {
+      "file": "348.jpg",
+      "day": 14,
+      "caption": "Lucrezia con la corona di fiori, nel giardino del resort"
+    },
+    {
+      "file": "349.jpg",
+      "day": 14,
+      "caption": "Il kayak giallo sotto la tettoia, con Taha'a dietro"
+    },
+    {
+      "file": "350.jpg",
+      "day": 14,
+      "caption": "Le palme piegate dal vento sopra il bar della spiaggia"
+    },
+    {
+      "file": "351.jpg",
+      "day": 14,
+      "caption": "Noi due, con le corone di foglie di cocco intrecciate a mano"
+    },
+    {
+      "file": "352.jpg",
+      "day": 14,
+      "caption": "Le corone appena fatte: la sua di fiori, la mia di foglie"
+    },
+    {
+      "file": "353.jpg",
+      "day": 14,
+      "caption": "Il nostro amico polinesiano apre una noce di cocco"
+    },
+    {
+      "file": "354.jpg",
+      "day": 14,
+      "caption": "Il maestro del cocco, tatuato dai piedi alla fronte"
+    },
+    {
+      "file": "355.jpg",
+      "day": 14,
+      "caption": "Come si sbuccia una noce secca, a mani nude"
+    },
+    {
+      "file": "356.jpg",
+      "day": 14,
+      "caption": "Lucrezia beve l'acqua di cocco direttamente dal frutto"
+    },
+    {
+      "file": "357.jpg",
+      "day": 14,
+      "caption": "Il saluto polinesiano, tra i gusci aperti"
+    },
+    {
+      "file": "358.jpg",
+      "day": 14,
+      "caption": "I sentieri di pietra nera sotto gli alberi"
+    },
+    {
+      "file": "359.jpg",
+      "day": 14,
+      "caption": "Il pontile verso i bungalow, tra le palme"
+    },
+    {
+      "file": "360.jpg",
+      "day": 14,
+      "caption": "Il molo del resort, con le montagne di Taha'a"
+    },
+    {
+      "file": "361.jpg",
+      "day": 14,
+      "caption": "Le canoe a bilanciere del resort, pronte per uscire"
+    },
+    {
+      "file": "362.jpg",
+      "day": 14,
+      "caption": "Un pandano con le radici a trampolo, davanti ai bungalow"
+    },
+    {
+      "file": "363.jpg",
+      "day": 14,
+      "caption": "Un catamarano in laguna, con il cielo che si chiude"
+    },
+    {
+      "file": "364.jpg",
+      "day": 14,
+      "caption": "Il ristorante sugli alberi, di sera"
+    },
+    {
+      "file": "365.jpg",
+      "day": 14,
+      "caption": "I bungalow sull'acqua, illuminati nella notte"
+    },
+    {
+      "file": "366.jpg",
+      "day": 15,
+      "caption": "Il buongiorno dal letto: la laguna dalla finestra del bungalow"
+    },
+    {
+      "file": "367.jpg",
+      "day": 15,
+      "caption": "I bungalow sull'acqua, visti dal kayak"
+    },
+    {
+      "file": "368.jpg",
+      "day": 15,
+      "caption": "In kayak, a due posti, verso gli isolotti"
+    },
+    {
+      "file": "369.jpg",
+      "day": 15,
+      "caption": "Lucrezia pagaia, io fotografo"
+    },
+    {
+      "file": "370.jpg",
+      "day": 15,
+      "caption": "Un pesce farfalla ci viene a guardare, al Coral Garden"
+    },
+    {
+      "file": "371.jpg",
+      "day": 15,
+      "caption": "Giallo e nero tra i coralli"
+    },
+    {
+      "file": "372.jpg",
+      "day": 15,
+      "caption": "Il pesce farfalla da vicino, sott'acqua"
+    },
+    {
+      "file": "373.jpg",
+      "day": 15,
+      "caption": "Il tramonto dalla spiaggia, prima dello show"
+    },
+    {
+      "file": "374.jpg",
+      "day": 15,
+      "caption": "L'ultima luce sul motu"
+    },
+    {
+      "file": "375.jpg",
+      "day": 15,
+      "caption": "Lo show al Polynesian Village: la compagnia di ballo in scena"
+    },
+    {
+      "file": "376.jpg",
+      "day": 15,
+      "caption": "Le danzatrici con le gonne di foglie di cocco"
+    },
+    {
+      "file": "377.jpg",
+      "day": 15,
+      "caption": "Le ballerine, con le corone di fiori"
+    },
+    {
+      "file": "378.jpg",
+      "day": 15,
+      "caption": "La danza tahitiana, a ritmo di tamburi"
+    },
+    {
+      "file": "379.jpg",
+      "day": 15,
+      "caption": "Lucrezia chiamata a ballare con la compagnia"
+    },
+    {
+      "file": "380.jpg",
+      "day": 15,
+      "caption": "Il direttore del resort, tatuato, con il bastone infuocato"
+    },
+    {
+      "file": "381.jpg",
+      "day": 15,
+      "caption": "I tre danzatori col fuoco"
+    },
+    {
+      "file": "382.jpg",
+      "day": 15,
+      "caption": "La torcia che gira, nel buio"
+    },
+    {
+      "file": "383.jpg",
+      "day": 15,
+      "caption": "Il cerchio di fuoco sulla sabbia"
+    },
+    {
+      "file": "384.jpg",
+      "day": 15,
+      "caption": "Lucrezia con il danzatore del fuoco, a fine show"
+    },
+    {
+      "file": "385.jpg",
+      "day": 15,
+      "caption": "Noi due col nostro amico, tatuato dalla testa ai piedi"
+    },
+    {
+      "file": "386.jpg",
+      "day": 15,
+      "caption": "Foto di gruppo con tutta la compagnia"
+    },
+    {
+      "file": "387.jpg",
+      "day": 16,
+      "caption": "Le palme nel vento, dal ristorante sugli alberi"
+    },
+    {
+      "file": "388.jpg",
+      "day": 16,
+      "caption": "Il giardino visto dall'alto, con il ponticello sul laghetto"
+    },
+    {
+      "file": "389.jpg",
+      "day": 16,
+      "caption": "Il ristorante sugli alberi, tra i rami"
+    },
+    {
+      "file": "390.jpg",
+      "day": 16,
+      "caption": "La spiaggia del motu, con Taha'a dietro"
+    },
+    {
+      "file": "391.jpg",
+      "day": 16,
+      "caption": "I bungalow sull'acqua, dalla riva"
+    },
+    {
+      "file": "392.jpg",
+      "day": 16,
+      "caption": "Lucrezia sul paddle, nella laguna piatta"
+    },
+    {
+      "file": "393.jpg",
+      "day": 16,
+      "caption": "Verso gli isolotti, sotto un cielo a pecorelle"
+    },
+    {
+      "file": "394.jpg",
+      "day": 16,
+      "caption": "La tavola sulla sabbia, a fine giro"
+    },
+    {
+      "file": "395.jpg",
+      "day": 17,
+      "caption": "Lucrezia con le carte d'imbarco: upgrade in priority class"
+    },
+    {
+      "file": "396.jpg",
+      "day": 17,
+      "caption": "L'ATR di Air Tahiti sulla pista di Raiatea"
+    },
+    {
+      "file": "397.jpg",
+      "day": 17,
+      "caption": "Lucrezia in pista, davanti al nostro aereo"
+    },
+    {
+      "file": "398.jpg",
+      "day": 17,
+      "caption": "Si sale a bordo, dalla pista"
+    },
+    {
+      "file": "399.jpg",
+      "day": 17,
+      "caption": "L'aeroporto di Bora Bora: due palme su uno scoglio e il monte Otemanu"
+    },
+    {
+      "file": "400.jpg",
+      "day": 17,
+      "caption": "Il cielo si apre, dal catamarano elettrico"
+    },
+    {
+      "file": "401.jpg",
+      "day": 17,
+      "caption": "Il catamarano 100% elettrico del resort"
+    },
+    {
+      "file": "402.jpg",
+      "day": 17,
+      "caption": "Il motu e i bungalow, all'ultima luce"
+    },
+    {
+      "file": "403.jpg",
+      "day": 17,
+      "caption": "Il ristorante sopraelevato, illuminato al tramonto"
+    },
+    {
+      "file": "404.jpg",
+      "day": 17,
+      "caption": "La fila dei bungalow sull'acqua, al crepuscolo"
+    },
+    {
+      "file": "405.jpg",
+      "day": 17,
+      "caption": "I bungalow del Le Bora Bora, dal mare"
+    },
+    {
+      "file": "406.jpg",
+      "day": 17,
+      "caption": "Arrivo al molo del resort, con il cielo rosa"
+    },
+    {
+      "file": "407.jpg",
+      "day": 17,
+      "caption": "L'ingresso del Le Bora Bora by Pearl Resorts"
+    },
+    {
+      "file": "408.jpg",
+      "day": 17,
+      "caption": "Il cielo carico sopra l'Otemanu, dal pontile illuminato"
+    },
+    {
+      "file": "409.jpg",
+      "day": 17,
+      "caption": "Lucrezia sul pontile, la prima sera a Bora Bora"
+    },
+    {
+      "file": "410.jpg",
+      "day": 17,
+      "caption": "Lucrezia sulla scala del ristorante, prima di cena"
+    },
+    {
+      "file": "411.jpg",
+      "day": 18,
+      "caption": "Il buongiorno dal bungalow: pontile, laguna e Otemanu"
+    },
+    {
+      "file": "412.jpg",
+      "day": 18,
+      "caption": "Il pontile di legno che porta ai bungalow"
+    },
+    {
+      "file": "413.jpg",
+      "day": 18,
+      "caption": "I bungalow e il monte Otemanu, al mattino"
+    },
+    {
+      "file": "414.jpg",
+      "day": 18,
+      "caption": "Il sole alto sulla laguna"
+    },
+    {
+      "file": "415.jpg",
+      "day": 18,
+      "caption": "Il pontile principale, verso la spiaggia"
+    },
+    {
+      "file": "416.jpg",
+      "day": 18,
+      "caption": "Il nostro bungalow, sull'acqua trasparente"
+    },
+    {
+      "file": "417.jpg",
+      "day": 18,
+      "caption": "Le nuvole sull'Otemanu"
+    },
+    {
+      "file": "418.jpg",
+      "day": 18,
+      "caption": "I coralli sotto i bungalow, dall'alto"
+    },
+    {
+      "file": "419.jpg",
+      "day": 18,
+      "caption": "La terrazza del bungalow, con la montagna dietro"
+    },
+    {
+      "file": "420.jpg",
+      "day": 18,
+      "caption": "La passerella sulla spiaggia, tra le palme"
+    },
+    {
+      "file": "421.jpg",
+      "day": 18,
+      "caption": "Le pietre in piedi sulla sabbia bianca"
+    },
+    {
+      "file": "422.jpg",
+      "day": 18,
+      "caption": "La passerella e i bungalow, verso l'Otemanu"
+    },
+    {
+      "file": "423.jpg",
+      "day": 18,
+      "caption": "Le palme sulla spiaggia del motu"
+    },
+    {
+      "file": "424.jpg",
+      "day": 18,
+      "caption": "Bungalow e pietre nere, dalla spiaggia"
+    },
+    {
+      "file": "425.jpg",
+      "day": 18,
+      "caption": "La piscina del resort, con la laguna dietro"
+    },
+    {
+      "file": "426.jpg",
+      "day": 18,
+      "caption": "Lucrezia balla con i danzatori di bronzo"
+    },
+    {
+      "file": "427.jpg",
+      "day": 18,
+      "caption": "In kayak, davanti al nostro bungalow"
+    },
+    {
+      "file": "428.jpg",
+      "day": 18,
+      "caption": "Lucrezia pagaia nel turchese, verso l'Otemanu"
+    },
+    {
+      "file": "429.jpg",
+      "day": 18,
+      "caption": "La riva del motu dall'acqua"
+    },
+    {
+      "file": "430.jpg",
+      "day": 18,
+      "caption": "Si cammina nell'acqua bassa, fino alla vita"
+    },
+    {
+      "file": "431.jpg",
+      "day": 18,
+      "caption": "La spiaggia e le palme, dal mare"
+    },
+    {
+      "file": "432.jpg",
+      "day": 18,
+      "caption": "L'acqua trasparente davanti alla spiaggia"
+    },
+    {
+      "file": "433.jpg",
+      "day": 18,
+      "caption": "Io sulla terrazza, con il sole che scende"
+    },
+    {
+      "file": "434.jpg",
+      "day": 18,
+      "caption": "Lucrezia con la corona di fiori fatta da lei"
+    },
+    {
+      "file": "435.jpg",
+      "day": 18,
+      "caption": "Lo show polinesiano: le danzatrici in scena"
+    },
+    {
+      "file": "436.jpg",
+      "day": 18,
+      "caption": "I tamburi e il danzatore in rosso"
+    },
+    {
+      "file": "437.jpg",
+      "day": 18,
+      "caption": "I danzatori col costume di fibre, nella luce del tramonto"
+    },
+    {
+      "file": "438.jpg",
+      "day": 18,
+      "caption": "Lucrezia tra i ballerini, chiamata a danzare"
+    },
+    {
+      "file": "439.jpg",
+      "day": 18,
+      "caption": "La danzatrice con il copricapo di piume"
+    },
+    {
+      "file": "440.jpg",
+      "day": 18,
+      "caption": "La danzatrice, a fine spettacolo"
+    },
+    {
+      "file": "441.jpg",
+      "day": 18,
+      "caption": "La prima sorpresa sotto il pontile: una razza"
+    },
+    {
+      "file": "442.jpg",
+      "day": 18,
+      "caption": "Le razze nell'acqua bassa, sotto le luci notturne"
+    },
+    {
+      "file": "443.jpg",
+      "day": 18,
+      "caption": "Uno squaletto che passa sotto il pontile"
+    },
+    {
+      "file": "444.jpg",
+      "day": 19,
+      "caption": "Lo stagno delle ninfee con la fontana, nel giardino del resort"
+    },
+    {
+      "file": "445.jpg",
+      "day": 19,
+      "caption": "Le ninfee viola, a perdita d'occhio"
+    },
+    {
+      "file": "446.jpg",
+      "day": 19,
+      "caption": "Il vialetto tra le palme"
+    },
+    {
+      "file": "447.jpg",
+      "day": 19,
+      "caption": "Il sentiero di sabbia nell'entroterra dell'isola"
+    },
+    {
+      "file": "448.jpg",
+      "day": 19,
+      "caption": "Il ponticello di legno tra i menhir di pietra"
+    },
+    {
+      "file": "449.jpg",
+      "day": 19,
+      "caption": "Lo scheletro di un dinosauro tra le pietre in piedi"
+    },
+    {
+      "file": "450.jpg",
+      "day": 19,
+      "caption": "Il dinosauro di legno, nel bosco"
+    },
+    {
+      "file": "451.jpg",
+      "day": 19,
+      "caption": "Le pietre in piedi, tra pandani e palme"
+    },
+    {
+      "file": "452.jpg",
+      "day": 19,
+      "caption": "Il piccolo dinosauro che sbuca dal verde"
+    },
+    {
+      "file": "453.jpg",
+      "day": 19,
+      "caption": "Il portale polinesiano, con le ante intagliate"
+    },
+    {
+      "file": "454.jpg",
+      "day": 19,
+      "caption": "I tiki di pietra, in fila tra i bambù"
+    },
+    {
+      "file": "455.jpg",
+      "day": 19,
+      "caption": "I bungalow e l'Otemanu, dal pontile"
+    },
+    {
+      "file": "456.jpg",
+      "day": 19,
+      "caption": "I bungalow sull'acqua, con la montagna dietro"
+    },
+    {
+      "file": "457.jpg",
+      "day": 19,
+      "caption": "La passerella verso i bungalow, sotto il cielo coperto"
+    },
+    {
+      "file": "458.jpg",
+      "day": 19,
+      "caption": "Il pontile curvo, all'ingresso dei bungalow"
+    },
+    {
+      "file": "459.jpg",
+      "day": 19,
+      "caption": "La passerella e l'Otemanu"
+    },
+    {
+      "file": "460.jpg",
+      "day": 19,
+      "caption": "Le due vette dell'Otemanu, dai bungalow"
+    },
+    {
+      "file": "461.jpg",
+      "day": 19,
+      "caption": "Noi due sul pontile, con il resort dietro"
+    },
+    {
+      "file": "462.jpg",
+      "day": 19,
+      "caption": "La dimostrazione dell'ota ika, il piatto tipico polinesiano: il tonno a dadini"
+    },
+    {
+      "file": "463.jpg",
+      "day": 19,
+      "caption": "Si aggiungono le verdure tagliate sottili"
+    },
+    {
+      "file": "464.jpg",
+      "day": 19,
+      "caption": "La ciotola di legno, con pesce e verdure"
+    },
+    {
+      "file": "465.jpg",
+      "day": 19,
+      "caption": "Il cuoco col cappello di foglie spreme il latte di cocco"
+    },
+    {
+      "file": "466.jpg",
+      "day": 19,
+      "caption": "Lucrezia assaggia l'ota ika appena fatto"
+    },
+    {
+      "file": "467.jpg",
+      "day": 19,
+      "caption": "Lucrezia con il suo piatto di ota ika"
+    },
+    {
+      "file": "468.jpg",
+      "day": 19,
+      "caption": "Il mio cappello di foglie di cocco, intrecciato sul momento"
+    },
+    {
+      "file": "469.jpg",
+      "day": 19,
+      "caption": "Noi due con i cappelli di foglie, in laguna"
+    },
+    {
+      "file": "470.jpg",
+      "day": 19,
+      "caption": "Il tramonto sul motu, con le palme in controluce"
+    },
+    {
+      "file": "471.jpg",
+      "day": 20,
+      "caption": "L'Otemanu dalla barca, con il cielo che si apre"
+    },
+    {
+      "file": "472.jpg",
+      "day": 20,
+      "caption": "La laguna mossa dal vento, verso Bora Bora"
+    },
+    {
+      "file": "473.jpg",
+      "day": 20,
+      "caption": "Lucrezia con l'ibisco rosso, nella laguna"
+    },
+    {
+      "file": "474.jpg",
+      "day": 20,
+      "caption": "Due cocktail blu, con la laguna dietro"
+    },
+    {
+      "file": "475.jpg",
+      "day": 20,
+      "caption": "Il cielo rosa sopra i bungalow, al tramonto"
+    },
+    {
+      "file": "476.jpg",
+      "day": 20,
+      "caption": "Le nuvole rosa sull'Otemanu, dalla spiaggia"
+    },
+    {
+      "file": "477.jpg",
+      "day": 20,
+      "caption": "Noi due sulla spiaggia, vestiti di bianco al tramonto"
+    },
+    {
+      "file": "478.jpg",
+      "day": 20,
+      "caption": "La cena romantica sulla spiaggia, apparecchiata per noi"
+    },
+    {
+      "file": "479.jpg",
+      "day": 20,
+      "caption": "Le palme e la piroga, all'ultima luce"
+    },
+    {
+      "file": "480.jpg",
+      "day": 21,
+      "caption": "L'ultima mattina a Bora Bora, vista dalla colazione"
+    },
+    {
+      "file": "481.jpg",
+      "day": 21,
+      "caption": "Il motu di fronte al resort, con le palme piegate dal vento"
+    },
+    {
+      "file": "482.jpg",
+      "day": 21,
+      "caption": "La terrazza del bungalow, la laguna fino al reef"
+    },
+    {
+      "file": "483.jpg",
+      "day": 21,
+      "caption": "Il turchese della laguna e il bianco della barriera, un'ultima volta"
+    },
+    {
+      "file": "484.jpg",
+      "day": 21,
+      "caption": "Il nostro bungalow sull'acqua, la scaletta che scende in mare"
+    },
+    {
+      "file": "485.jpg",
+      "day": 21,
+      "caption": "Il molo del resort tra le fronde di un albero"
+    },
+    {
+      "file": "486.jpg",
+      "day": 21,
+      "caption": "Il monte Otemanu sopra i bungalow sull'acqua"
+    },
+    {
+      "file": "487.jpg",
+      "day": 21,
+      "caption": "I bungalow sulle palafitte, visti dalla spiaggia"
+    },
+    {
+      "file": "488.jpg",
+      "day": 21,
+      "caption": "L'Otemanu e la laguna, il pomeriggio del saluto"
+    },
+    {
+      "file": "489.jpg",
+      "day": 21,
+      "caption": "Noi due sulla spiaggia, l'ultimo selfie a Bora Bora"
+    },
+    {
+      "file": "490.jpg",
+      "day": 21,
+      "caption": "Le palme nel vento sulla spiaggia del resort"
+    },
+    {
+      "file": "491.jpg",
+      "day": 21,
+      "caption": "Il pontile verso il molo principale, in attesa del catamarano"
+    },
+    {
+      "file": "492.jpg",
+      "day": 21,
+      "caption": "La spiaggia del resort, con il sole che scende"
+    },
+    {
+      "file": "493.jpg",
+      "day": 21,
+      "caption": "Controluce tra le palme, sul pontile"
+    },
+    {
+      "file": "494.jpg",
+      "day": 21,
+      "caption": "I bungalow sull'acqua si allontanano dal catamarano"
+    },
+    {
+      "file": "495.jpg",
+      "day": 21,
+      "caption": "L'isola principale e l'Otemanu, dall'altra parte della laguna"
+    },
+    {
+      "file": "496.jpg",
+      "day": 21,
+      "caption": "Le due cime dell'Otemanu dal catamarano"
+    },
+    {
+      "file": "497.jpg",
+      "day": 21,
+      "caption": "Il motu con le due palme, davanti all'aeroporto di Bora Bora"
+    },
+    {
+      "file": "498.jpg",
+      "day": 21,
+      "caption": "L'ultimo sguardo all'Otemanu prima dell'imbarco"
+    },
+    {
+      "file": "499.jpg",
+      "day": 21,
+      "caption": "L'ATR di Air Tahiti che ci riporta a Papeete"
+    }
+  ]
 }
